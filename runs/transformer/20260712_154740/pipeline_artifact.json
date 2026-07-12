@@ -1,0 +1,13 @@
+{
+  "model": "transformer",
+  "run_dir": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\20260712_154740",
+  "checkpoint": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\20260712_154740\\transformer_outputs\\best.pt",
+  "generated_jsonl": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\20260712_154740\\generated_samples.jsonl",
+  "seed": 123,
+  "epochs": 20,
+  "batch_size": 128,
+  "lr": 0.001,
+  "weight_decay": 0.0001,
+  "predict_prompt": "丽日照残春",
+  "acrostic_prompt": "深度学习"
+}

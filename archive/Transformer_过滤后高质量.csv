@@ -1,0 +1,8 @@
+﻿token_leak_num,format_score,sent_count,char_repeat,bigram_repeat,unique_word_rate,cangtou_acc,rhyme_ok,rhyme_2,rhyme_4,prompt,genre,mode,raw_poem,total_score
+0,0.0,0,0.0,0.0,0.0,0.0,0,,,丽日照残春,wuyan_jueju,prefix_continue,,0.3
+0,0.0,0,0.0,0.0,0.0,0.0,0,,,深度学习,qiyan_jueju,cangtou,,0.3
+0,0.0,0,0.0,0.0,0.0,0.0,0,,,月夜山居,qiyan_jueju,normal,,0.3
+0,0.0,0,0.0,0.0,0.0,0.0,0,,,江畔黄昏,qiyan_jueju,normal,,0.3
+0,0.0,0,0.0,0.0,0.0,0.0,0,,,江楼晚忆,qiyan_jueju,normal,,0.3
+0,0.0,0,0.0,0.0,0.0,0.0,0,,,秋日闲思,qiyan_jueju,normal,,0.3
+0,0.0,0,0.0,0.0,0.0,0.0,0,,,都市记忆,qiyan_jueju,normal,,0.3

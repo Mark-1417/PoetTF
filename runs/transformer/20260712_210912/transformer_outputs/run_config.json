@@ -1,0 +1,32 @@
+{
+  "train_data": "/project/clli_09/poetry/pytorch_peot_rnn-main/data/processed/train.jsonl",
+  "valid_data": "/project/clli_09/poetry/pytorch_peot_rnn-main/data/processed/valid.jsonl",
+  "output_dir": "/project/clli_09/poetry/pytorch_peot_rnn-main/runs/transformer/20260712_210912/transformer_outputs",
+  "run_name": null,
+  "max_seq_len": 128,
+  "min_frequency": 1,
+  "genres": [
+    "WUJUE",
+    "QIJUE",
+    "WULV",
+    "QILV"
+  ],
+  "quality_flags": [
+    "clean",
+    "has_placeholder"
+  ],
+  "include_low_confidence": false,
+  "d_model": 128,
+  "nhead": 4,
+  "num_layers": 2,
+  "ffn_dim": 512,
+  "dropout": 0.1,
+  "batch_size": 32,
+  "epochs": 2,
+  "lr": 0.0003,
+  "weight_decay": 0.01,
+  "patience": 3,
+  "min_delta": 0.0,
+  "seed": 123,
+  "ignore_unk_target": false
+}

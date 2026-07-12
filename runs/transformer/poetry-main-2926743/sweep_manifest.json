@@ -1,0 +1,3032 @@
+{
+  "run_name": "poetry-main-2926743",
+  "model": "transformer",
+  "checkpoint": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\poetry-main-2926743\\transformer_outputs\\best.pt",
+  "vocab": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\poetry-main-2926743\\transformer_outputs\\vocab.json",
+  "records": [
+    {
+      "sweep_id": "case_001",
+      "generated_jsonl": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\poetry-main-2926743\\sweep\\case_001\\generated_samples.jsonl",
+      "report_dir": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\evaluation\\reports\\transformer\\poetry-main-2926743_sweep\\case_001",
+      "decode_config": {
+        "temperature": 0.8,
+        "top_k": 50,
+        "top_p": 0.9,
+        "num_beams": 1,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 2
+      },
+      "metrics": {
+        "token_leak_num": 0.0,
+        "keyword_count": 0.8333333333333334,
+        "keyword_hit_count": 0.0,
+        "keyword_coverage": 0.0,
+        "train_exact_copy": 0.0,
+        "format_score": 1.0,
+        "sent_count": 6.0,
+        "char_repeat": 0.19412083333333333,
+        "bigram_repeat": 0.0,
+        "unique_word_rate": 0.8058791666666666,
+        "cangtou_acc": 0.08333333333333333,
+        "rhyme_ok": 0.2708333333333333,
+        "total_score": 0.8059645833333334
+      }
+    },
+    {
+      "sweep_id": "case_002",
+      "generated_jsonl": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\poetry-main-2926743\\sweep\\case_002\\generated_samples.jsonl",
+      "report_dir": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\evaluation\\reports\\transformer\\poetry-main-2926743_sweep\\case_002",
+      "decode_config": {
+        "temperature": 0.8,
+        "top_k": 50,
+        "top_p": 0.9,
+        "num_beams": 1,
+        "repetition_penalty": 1.1,
+        "no_repeat_ngram_size": 2
+      },
+      "metrics": {
+        "token_leak_num": 0.0,
+        "keyword_count": 0.8333333333333334,
+        "keyword_hit_count": 0.0,
+        "keyword_coverage": 0.0,
+        "train_exact_copy": 0.0,
+        "format_score": 1.0,
+        "sent_count": 6.0,
+        "char_repeat": 0.11822916666666668,
+        "bigram_repeat": 0.0,
+        "unique_word_rate": 0.8817708333333334,
+        "cangtou_acc": 0.08333333333333333,
+        "rhyme_ok": 0.25,
+        "total_score": 0.8180187499999999
+      }
+    },
+    {
+      "sweep_id": "case_003",
+      "generated_jsonl": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\poetry-main-2926743\\sweep\\case_003\\generated_samples.jsonl",
+      "report_dir": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\evaluation\\reports\\transformer\\poetry-main-2926743_sweep\\case_003",
+      "decode_config": {
+        "temperature": 0.8,
+        "top_k": 50,
+        "top_p": 0.9,
+        "num_beams": 3,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 2
+      },
+      "metrics": {
+        "token_leak_num": 0.0,
+        "keyword_count": 0.8333333333333334,
+        "keyword_hit_count": 0.0,
+        "keyword_coverage": 0.0,
+        "train_exact_copy": 0.0,
+        "format_score": 1.0,
+        "sent_count": 6.0,
+        "char_repeat": 0.3509645833333333,
+        "bigram_repeat": 0.0,
+        "unique_word_rate": 0.6490354166666666,
+        "cangtou_acc": 0.08333333333333333,
+        "rhyme_ok": 0.25,
+        "total_score": 0.7714729166666666
+      }
+    },
+    {
+      "sweep_id": "case_004",
+      "generated_jsonl": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\poetry-main-2926743\\sweep\\case_004\\generated_samples.jsonl",
+      "report_dir": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\evaluation\\reports\\transformer\\poetry-main-2926743_sweep\\case_004",
+      "decode_config": {
+        "temperature": 0.8,
+        "top_k": 50,
+        "top_p": 0.9,
+        "num_beams": 3,
+        "repetition_penalty": 1.1,
+        "no_repeat_ngram_size": 2
+      },
+      "metrics": {
+        "token_leak_num": 0.0,
+        "keyword_count": 0.8333333333333334,
+        "keyword_hit_count": 0.0,
+        "keyword_coverage": 0.0,
+        "train_exact_copy": 0.0,
+        "format_score": 1.0,
+        "sent_count": 6.0,
+        "char_repeat": 0.22767916666666665,
+        "bigram_repeat": 0.0,
+        "unique_word_rate": 0.7723208333333332,
+        "cangtou_acc": 0.08333333333333333,
+        "rhyme_ok": 0.2708333333333333,
+        "total_score": 0.79925625
+      }
+    },
+    {
+      "sweep_id": "case_005",
+      "generated_jsonl": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\poetry-main-2926743\\sweep\\case_005\\generated_samples.jsonl",
+      "report_dir": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\evaluation\\reports\\transformer\\poetry-main-2926743_sweep\\case_005",
+      "decode_config": {
+        "temperature": 0.8,
+        "top_k": 50,
+        "top_p": 0.95,
+        "num_beams": 1,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 2
+      },
+      "metrics": {
+        "token_leak_num": 0.0,
+        "keyword_count": 0.8333333333333334,
+        "keyword_hit_count": 0.0,
+        "keyword_coverage": 0.0,
+        "train_exact_copy": 0.0,
+        "format_score": 1.0,
+        "sent_count": 6.0,
+        "char_repeat": 0.18161875000000002,
+        "bigram_repeat": 0.0,
+        "unique_word_rate": 0.8183812500000002,
+        "cangtou_acc": 0.08333333333333333,
+        "rhyme_ok": 0.22916666666666666,
+        "total_score": 0.8022229166666667
+      }
+    },
+    {
+      "sweep_id": "case_006",
+      "generated_jsonl": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\poetry-main-2926743\\sweep\\case_006\\generated_samples.jsonl",
+      "report_dir": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\evaluation\\reports\\transformer\\poetry-main-2926743_sweep\\case_006",
+      "decode_config": {
+        "temperature": 0.8,
+        "top_k": 50,
+        "top_p": 0.95,
+        "num_beams": 1,
+        "repetition_penalty": 1.1,
+        "no_repeat_ngram_size": 2
+      },
+      "metrics": {
+        "token_leak_num": 0.0,
+        "keyword_count": 0.8333333333333334,
+        "keyword_hit_count": 0.0,
+        "keyword_coverage": 0.0,
+        "train_exact_copy": 0.0,
+        "format_score": 1.0,
+        "sent_count": 6.0,
+        "char_repeat": 0.13378333333333334,
+        "bigram_repeat": 0.0,
+        "unique_word_rate": 0.8662166666666667,
+        "cangtou_acc": 0.08333333333333333,
+        "rhyme_ok": 0.2916666666666667,
+        "total_score": 0.8211604166666667
+      }
+    },
+    {
+      "sweep_id": "case_007",
+      "generated_jsonl": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\poetry-main-2926743\\sweep\\case_007\\generated_samples.jsonl",
+      "report_dir": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\evaluation\\reports\\transformer\\poetry-main-2926743_sweep\\case_007",
+      "decode_config": {
+        "temperature": 0.8,
+        "top_k": 50,
+        "top_p": 0.95,
+        "num_beams": 3,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 2
+      },
+      "metrics": {
+        "token_leak_num": 0.0,
+        "keyword_count": 0.8333333333333334,
+        "keyword_hit_count": 0.0,
+        "keyword_coverage": 0.0,
+        "train_exact_copy": 0.0,
+        "format_score": 1.0,
+        "sent_count": 6.0,
+        "char_repeat": 0.3509645833333333,
+        "bigram_repeat": 0.0,
+        "unique_word_rate": 0.6490354166666666,
+        "cangtou_acc": 0.08333333333333333,
+        "rhyme_ok": 0.25,
+        "total_score": 0.7714729166666666
+      }
+    },
+    {
+      "sweep_id": "case_008",
+      "generated_jsonl": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\poetry-main-2926743\\sweep\\case_008\\generated_samples.jsonl",
+      "report_dir": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\evaluation\\reports\\transformer\\poetry-main-2926743_sweep\\case_008",
+      "decode_config": {
+        "temperature": 0.8,
+        "top_k": 50,
+        "top_p": 0.95,
+        "num_beams": 3,
+        "repetition_penalty": 1.1,
+        "no_repeat_ngram_size": 2
+      },
+      "metrics": {
+        "token_leak_num": 0.0,
+        "keyword_count": 0.8333333333333334,
+        "keyword_hit_count": 0.0,
+        "keyword_coverage": 0.0,
+        "train_exact_copy": 0.0,
+        "format_score": 1.0,
+        "sent_count": 6.0,
+        "char_repeat": 0.22767916666666665,
+        "bigram_repeat": 0.0,
+        "unique_word_rate": 0.7723208333333332,
+        "cangtou_acc": 0.08333333333333333,
+        "rhyme_ok": 0.2708333333333333,
+        "total_score": 0.79925625
+      }
+    },
+    {
+      "sweep_id": "case_009",
+      "generated_jsonl": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\poetry-main-2926743\\sweep\\case_009\\generated_samples.jsonl",
+      "report_dir": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\evaluation\\reports\\transformer\\poetry-main-2926743_sweep\\case_009",
+      "decode_config": {
+        "temperature": 0.8,
+        "top_k": 50,
+        "top_p": 1.0,
+        "num_beams": 1,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 2
+      },
+      "metrics": {
+        "token_leak_num": 0.0,
+        "keyword_count": 0.8333333333333334,
+        "keyword_hit_count": 0.0,
+        "keyword_coverage": 0.0,
+        "train_exact_copy": 0.0,
+        "format_score": 1.0,
+        "sent_count": 6.0,
+        "char_repeat": 0.17782708333333333,
+        "bigram_repeat": 0.0,
+        "unique_word_rate": 0.8221729166666666,
+        "cangtou_acc": 0.08333333333333333,
+        "rhyme_ok": 0.22916666666666666,
+        "total_score": 0.8029729166666667
+      }
+    },
+    {
+      "sweep_id": "case_010",
+      "generated_jsonl": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\poetry-main-2926743\\sweep\\case_010\\generated_samples.jsonl",
+      "report_dir": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\evaluation\\reports\\transformer\\poetry-main-2926743_sweep\\case_010",
+      "decode_config": {
+        "temperature": 0.8,
+        "top_k": 50,
+        "top_p": 1.0,
+        "num_beams": 1,
+        "repetition_penalty": 1.1,
+        "no_repeat_ngram_size": 2
+      },
+      "metrics": {
+        "token_leak_num": 0.0,
+        "keyword_count": 0.8333333333333334,
+        "keyword_hit_count": 0.0,
+        "keyword_coverage": 0.0,
+        "train_exact_copy": 0.0,
+        "format_score": 1.0,
+        "sent_count": 6.0,
+        "char_repeat": 0.12328541666666666,
+        "bigram_repeat": 0.0,
+        "unique_word_rate": 0.8767145833333334,
+        "cangtou_acc": 0.08333333333333333,
+        "rhyme_ok": 0.22916666666666666,
+        "total_score": 0.8138916666666667
+      }
+    },
+    {
+      "sweep_id": "case_011",
+      "generated_jsonl": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\poetry-main-2926743\\sweep\\case_011\\generated_samples.jsonl",
+      "report_dir": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\evaluation\\reports\\transformer\\poetry-main-2926743_sweep\\case_011",
+      "decode_config": {
+        "temperature": 0.8,
+        "top_k": 50,
+        "top_p": 1.0,
+        "num_beams": 3,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 2
+      },
+      "metrics": {
+        "token_leak_num": 0.0,
+        "keyword_count": 0.8333333333333334,
+        "keyword_hit_count": 0.0,
+        "keyword_coverage": 0.0,
+        "train_exact_copy": 0.0,
+        "format_score": 1.0,
+        "sent_count": 6.0,
+        "char_repeat": 0.3509645833333333,
+        "bigram_repeat": 0.0,
+        "unique_word_rate": 0.6490354166666666,
+        "cangtou_acc": 0.08333333333333333,
+        "rhyme_ok": 0.25,
+        "total_score": 0.7714729166666666
+      }
+    },
+    {
+      "sweep_id": "case_012",
+      "generated_jsonl": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\poetry-main-2926743\\sweep\\case_012\\generated_samples.jsonl",
+      "report_dir": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\evaluation\\reports\\transformer\\poetry-main-2926743_sweep\\case_012",
+      "decode_config": {
+        "temperature": 0.8,
+        "top_k": 50,
+        "top_p": 1.0,
+        "num_beams": 3,
+        "repetition_penalty": 1.1,
+        "no_repeat_ngram_size": 2
+      },
+      "metrics": {
+        "token_leak_num": 0.0,
+        "keyword_count": 0.8333333333333334,
+        "keyword_hit_count": 0.0,
+        "keyword_coverage": 0.0,
+        "train_exact_copy": 0.0,
+        "format_score": 1.0,
+        "sent_count": 6.0,
+        "char_repeat": 0.22767916666666665,
+        "bigram_repeat": 0.0,
+        "unique_word_rate": 0.7723208333333332,
+        "cangtou_acc": 0.08333333333333333,
+        "rhyme_ok": 0.2708333333333333,
+        "total_score": 0.79925625
+      }
+    },
+    {
+      "sweep_id": "case_013",
+      "generated_jsonl": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\poetry-main-2926743\\sweep\\case_013\\generated_samples.jsonl",
+      "report_dir": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\evaluation\\reports\\transformer\\poetry-main-2926743_sweep\\case_013",
+      "decode_config": {
+        "temperature": 0.8,
+        "top_k": 100,
+        "top_p": 0.9,
+        "num_beams": 1,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 2
+      },
+      "metrics": {
+        "token_leak_num": 0.0,
+        "keyword_count": 0.8333333333333334,
+        "keyword_hit_count": 0.0,
+        "keyword_coverage": 0.0,
+        "train_exact_copy": 0.0,
+        "format_score": 1.0,
+        "sent_count": 6.0,
+        "char_repeat": 0.1817020833333333,
+        "bigram_repeat": 0.0,
+        "unique_word_rate": 0.8182979166666667,
+        "cangtou_acc": 0.08333333333333333,
+        "rhyme_ok": 0.2916666666666667,
+        "total_score": 0.8115749999999999
+      }
+    },
+    {
+      "sweep_id": "case_014",
+      "generated_jsonl": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\poetry-main-2926743\\sweep\\case_014\\generated_samples.jsonl",
+      "report_dir": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\evaluation\\reports\\transformer\\poetry-main-2926743_sweep\\case_014",
+      "decode_config": {
+        "temperature": 0.8,
+        "top_k": 100,
+        "top_p": 0.9,
+        "num_beams": 1,
+        "repetition_penalty": 1.1,
+        "no_repeat_ngram_size": 2
+      },
+      "metrics": {
+        "token_leak_num": 0.0,
+        "keyword_count": 0.8333333333333334,
+        "keyword_hit_count": 0.0,
+        "keyword_coverage": 0.0,
+        "train_exact_copy": 0.0,
+        "format_score": 1.0,
+        "sent_count": 6.0,
+        "char_repeat": 0.11271666666666667,
+        "bigram_repeat": 0.0,
+        "unique_word_rate": 0.8872833333333334,
+        "cangtou_acc": 0.08333333333333333,
+        "rhyme_ok": 0.2916666666666667,
+        "total_score": 0.8253770833333333
+      }
+    },
+    {
+      "sweep_id": "case_015",
+      "generated_jsonl": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\poetry-main-2926743\\sweep\\case_015\\generated_samples.jsonl",
+      "report_dir": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\evaluation\\reports\\transformer\\poetry-main-2926743_sweep\\case_015",
+      "decode_config": {
+        "temperature": 0.8,
+        "top_k": 100,
+        "top_p": 0.9,
+        "num_beams": 3,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 2
+      },
+      "metrics": {
+        "token_leak_num": 0.0,
+        "keyword_count": 0.8333333333333334,
+        "keyword_hit_count": 0.0,
+        "keyword_coverage": 0.0,
+        "train_exact_copy": 0.0,
+        "format_score": 1.0,
+        "sent_count": 6.0,
+        "char_repeat": 0.3509645833333333,
+        "bigram_repeat": 0.0,
+        "unique_word_rate": 0.6490354166666666,
+        "cangtou_acc": 0.08333333333333333,
+        "rhyme_ok": 0.25,
+        "total_score": 0.7714729166666666
+      }
+    },
+    {
+      "sweep_id": "case_016",
+      "generated_jsonl": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\poetry-main-2926743\\sweep\\case_016\\generated_samples.jsonl",
+      "report_dir": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\evaluation\\reports\\transformer\\poetry-main-2926743_sweep\\case_016",
+      "decode_config": {
+        "temperature": 0.8,
+        "top_k": 100,
+        "top_p": 0.9,
+        "num_beams": 3,
+        "repetition_penalty": 1.1,
+        "no_repeat_ngram_size": 2
+      },
+      "metrics": {
+        "token_leak_num": 0.0,
+        "keyword_count": 0.8333333333333334,
+        "keyword_hit_count": 0.0,
+        "keyword_coverage": 0.0,
+        "train_exact_copy": 0.0,
+        "format_score": 1.0,
+        "sent_count": 6.0,
+        "char_repeat": 0.22767916666666665,
+        "bigram_repeat": 0.0,
+        "unique_word_rate": 0.7723208333333332,
+        "cangtou_acc": 0.08333333333333333,
+        "rhyme_ok": 0.2708333333333333,
+        "total_score": 0.79925625
+      }
+    },
+    {
+      "sweep_id": "case_017",
+      "generated_jsonl": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\poetry-main-2926743\\sweep\\case_017\\generated_samples.jsonl",
+      "report_dir": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\evaluation\\reports\\transformer\\poetry-main-2926743_sweep\\case_017",
+      "decode_config": {
+        "temperature": 0.8,
+        "top_k": 100,
+        "top_p": 0.95,
+        "num_beams": 1,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 2
+      },
+      "metrics": {
+        "token_leak_num": 0.0,
+        "keyword_count": 0.8333333333333334,
+        "keyword_hit_count": 0.0,
+        "keyword_coverage": 0.0,
+        "train_exact_copy": 0.0,
+        "format_score": 1.0,
+        "sent_count": 6.0,
+        "char_repeat": 0.15245416666666667,
+        "bigram_repeat": 0.0,
+        "unique_word_rate": 0.8475458333333333,
+        "cangtou_acc": 0.08333333333333333,
+        "rhyme_ok": 0.2708333333333333,
+        "total_score": 0.8143041666666667
+      }
+    },
+    {
+      "sweep_id": "case_018",
+      "generated_jsonl": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\poetry-main-2926743\\sweep\\case_018\\generated_samples.jsonl",
+      "report_dir": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\evaluation\\reports\\transformer\\poetry-main-2926743_sweep\\case_018",
+      "decode_config": {
+        "temperature": 0.8,
+        "top_k": 100,
+        "top_p": 0.95,
+        "num_beams": 1,
+        "repetition_penalty": 1.1,
+        "no_repeat_ngram_size": 2
+      },
+      "metrics": {
+        "token_leak_num": 0.0,
+        "keyword_count": 0.8333333333333334,
+        "keyword_hit_count": 0.0,
+        "keyword_coverage": 0.0,
+        "train_exact_copy": 0.0,
+        "format_score": 1.0,
+        "sent_count": 6.0,
+        "char_repeat": 0.10595,
+        "bigram_repeat": 0.0,
+        "unique_word_rate": 0.89405,
+        "cangtou_acc": 0.08333333333333333,
+        "rhyme_ok": 0.1875,
+        "total_score": 0.8111041666666666
+      }
+    },
+    {
+      "sweep_id": "case_019",
+      "generated_jsonl": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\poetry-main-2926743\\sweep\\case_019\\generated_samples.jsonl",
+      "report_dir": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\evaluation\\reports\\transformer\\poetry-main-2926743_sweep\\case_019",
+      "decode_config": {
+        "temperature": 0.8,
+        "top_k": 100,
+        "top_p": 0.95,
+        "num_beams": 3,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 2
+      },
+      "metrics": {
+        "token_leak_num": 0.0,
+        "keyword_count": 0.8333333333333334,
+        "keyword_hit_count": 0.0,
+        "keyword_coverage": 0.0,
+        "train_exact_copy": 0.0,
+        "format_score": 1.0,
+        "sent_count": 6.0,
+        "char_repeat": 0.3509645833333333,
+        "bigram_repeat": 0.0,
+        "unique_word_rate": 0.6490354166666666,
+        "cangtou_acc": 0.08333333333333333,
+        "rhyme_ok": 0.25,
+        "total_score": 0.7714729166666666
+      }
+    },
+    {
+      "sweep_id": "case_020",
+      "generated_jsonl": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\poetry-main-2926743\\sweep\\case_020\\generated_samples.jsonl",
+      "report_dir": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\evaluation\\reports\\transformer\\poetry-main-2926743_sweep\\case_020",
+      "decode_config": {
+        "temperature": 0.8,
+        "top_k": 100,
+        "top_p": 0.95,
+        "num_beams": 3,
+        "repetition_penalty": 1.1,
+        "no_repeat_ngram_size": 2
+      },
+      "metrics": {
+        "token_leak_num": 0.0,
+        "keyword_count": 0.8333333333333334,
+        "keyword_hit_count": 0.0,
+        "keyword_coverage": 0.0,
+        "train_exact_copy": 0.0,
+        "format_score": 1.0,
+        "sent_count": 6.0,
+        "char_repeat": 0.22767916666666665,
+        "bigram_repeat": 0.0,
+        "unique_word_rate": 0.7723208333333332,
+        "cangtou_acc": 0.08333333333333333,
+        "rhyme_ok": 0.2708333333333333,
+        "total_score": 0.79925625
+      }
+    },
+    {
+      "sweep_id": "case_021",
+      "generated_jsonl": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\poetry-main-2926743\\sweep\\case_021\\generated_samples.jsonl",
+      "report_dir": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\evaluation\\reports\\transformer\\poetry-main-2926743_sweep\\case_021",
+      "decode_config": {
+        "temperature": 0.8,
+        "top_k": 100,
+        "top_p": 1.0,
+        "num_beams": 1,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 2
+      },
+      "metrics": {
+        "token_leak_num": 0.0,
+        "keyword_count": 0.8333333333333334,
+        "keyword_hit_count": 0.0,
+        "keyword_coverage": 0.0,
+        "train_exact_copy": 0.0,
+        "format_score": 1.0,
+        "sent_count": 6.0,
+        "char_repeat": 0.1521583333333333,
+        "bigram_repeat": 0.0,
+        "unique_word_rate": 0.8478416666666666,
+        "cangtou_acc": 0.08333333333333333,
+        "rhyme_ok": 0.25,
+        "total_score": 0.8112375
+      }
+    },
+    {
+      "sweep_id": "case_022",
+      "generated_jsonl": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\poetry-main-2926743\\sweep\\case_022\\generated_samples.jsonl",
+      "report_dir": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\evaluation\\reports\\transformer\\poetry-main-2926743_sweep\\case_022",
+      "decode_config": {
+        "temperature": 0.8,
+        "top_k": 100,
+        "top_p": 1.0,
+        "num_beams": 1,
+        "repetition_penalty": 1.1,
+        "no_repeat_ngram_size": 2
+      },
+      "metrics": {
+        "token_leak_num": 0.0,
+        "keyword_count": 0.8333333333333334,
+        "keyword_hit_count": 0.0,
+        "keyword_coverage": 0.0,
+        "train_exact_copy": 0.0,
+        "format_score": 1.0,
+        "sent_count": 6.0,
+        "char_repeat": 0.10036875,
+        "bigram_repeat": 0.0,
+        "unique_word_rate": 0.89963125,
+        "cangtou_acc": 0.08333333333333333,
+        "rhyme_ok": 0.25,
+        "total_score": 0.8215916666666666
+      }
+    },
+    {
+      "sweep_id": "case_023",
+      "generated_jsonl": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\poetry-main-2926743\\sweep\\case_023\\generated_samples.jsonl",
+      "report_dir": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\evaluation\\reports\\transformer\\poetry-main-2926743_sweep\\case_023",
+      "decode_config": {
+        "temperature": 0.8,
+        "top_k": 100,
+        "top_p": 1.0,
+        "num_beams": 3,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 2
+      },
+      "metrics": {
+        "token_leak_num": 0.0,
+        "keyword_count": 0.8333333333333334,
+        "keyword_hit_count": 0.0,
+        "keyword_coverage": 0.0,
+        "train_exact_copy": 0.0,
+        "format_score": 1.0,
+        "sent_count": 6.0,
+        "char_repeat": 0.3509645833333333,
+        "bigram_repeat": 0.0,
+        "unique_word_rate": 0.6490354166666666,
+        "cangtou_acc": 0.08333333333333333,
+        "rhyme_ok": 0.25,
+        "total_score": 0.7714729166666666
+      }
+    },
+    {
+      "sweep_id": "case_024",
+      "generated_jsonl": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\poetry-main-2926743\\sweep\\case_024\\generated_samples.jsonl",
+      "report_dir": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\evaluation\\reports\\transformer\\poetry-main-2926743_sweep\\case_024",
+      "decode_config": {
+        "temperature": 0.8,
+        "top_k": 100,
+        "top_p": 1.0,
+        "num_beams": 3,
+        "repetition_penalty": 1.1,
+        "no_repeat_ngram_size": 2
+      },
+      "metrics": {
+        "token_leak_num": 0.0,
+        "keyword_count": 0.8333333333333334,
+        "keyword_hit_count": 0.0,
+        "keyword_coverage": 0.0,
+        "train_exact_copy": 0.0,
+        "format_score": 1.0,
+        "sent_count": 6.0,
+        "char_repeat": 0.22767916666666665,
+        "bigram_repeat": 0.0,
+        "unique_word_rate": 0.7723208333333332,
+        "cangtou_acc": 0.08333333333333333,
+        "rhyme_ok": 0.2708333333333333,
+        "total_score": 0.79925625
+      }
+    },
+    {
+      "sweep_id": "case_025",
+      "generated_jsonl": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\poetry-main-2926743\\sweep\\case_025\\generated_samples.jsonl",
+      "report_dir": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\evaluation\\reports\\transformer\\poetry-main-2926743_sweep\\case_025",
+      "decode_config": {
+        "temperature": 0.8,
+        "top_k": 200,
+        "top_p": 0.9,
+        "num_beams": 1,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 2
+      },
+      "metrics": {
+        "token_leak_num": 0.0,
+        "keyword_count": 0.8333333333333334,
+        "keyword_hit_count": 0.0,
+        "keyword_coverage": 0.0,
+        "train_exact_copy": 0.0,
+        "format_score": 1.0,
+        "sent_count": 6.0,
+        "char_repeat": 0.14263333333333336,
+        "bigram_repeat": 0.0,
+        "unique_word_rate": 0.8573666666666666,
+        "cangtou_acc": 0.08333333333333333,
+        "rhyme_ok": 0.25,
+        "total_score": 0.8131395833333332
+      }
+    },
+    {
+      "sweep_id": "case_026",
+      "generated_jsonl": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\poetry-main-2926743\\sweep\\case_026\\generated_samples.jsonl",
+      "report_dir": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\evaluation\\reports\\transformer\\poetry-main-2926743_sweep\\case_026",
+      "decode_config": {
+        "temperature": 0.8,
+        "top_k": 200,
+        "top_p": 0.9,
+        "num_beams": 1,
+        "repetition_penalty": 1.1,
+        "no_repeat_ngram_size": 2
+      },
+      "metrics": {
+        "token_leak_num": 0.0,
+        "keyword_count": 0.8333333333333334,
+        "keyword_hit_count": 0.0,
+        "keyword_coverage": 0.0,
+        "train_exact_copy": 0.0,
+        "format_score": 1.0,
+        "sent_count": 6.0,
+        "char_repeat": 0.10996666666666666,
+        "bigram_repeat": 0.0,
+        "unique_word_rate": 0.8900333333333333,
+        "cangtou_acc": 0.08333333333333333,
+        "rhyme_ok": 0.1875,
+        "total_score": 0.8103000000000001
+      }
+    },
+    {
+      "sweep_id": "case_027",
+      "generated_jsonl": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\poetry-main-2926743\\sweep\\case_027\\generated_samples.jsonl",
+      "report_dir": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\evaluation\\reports\\transformer\\poetry-main-2926743_sweep\\case_027",
+      "decode_config": {
+        "temperature": 0.8,
+        "top_k": 200,
+        "top_p": 0.9,
+        "num_beams": 3,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 2
+      },
+      "metrics": {
+        "token_leak_num": 0.0,
+        "keyword_count": 0.8333333333333334,
+        "keyword_hit_count": 0.0,
+        "keyword_coverage": 0.0,
+        "train_exact_copy": 0.0,
+        "format_score": 1.0,
+        "sent_count": 6.0,
+        "char_repeat": 0.3509645833333333,
+        "bigram_repeat": 0.0,
+        "unique_word_rate": 0.6490354166666666,
+        "cangtou_acc": 0.08333333333333333,
+        "rhyme_ok": 0.25,
+        "total_score": 0.7714729166666666
+      }
+    },
+    {
+      "sweep_id": "case_028",
+      "generated_jsonl": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\poetry-main-2926743\\sweep\\case_028\\generated_samples.jsonl",
+      "report_dir": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\evaluation\\reports\\transformer\\poetry-main-2926743_sweep\\case_028",
+      "decode_config": {
+        "temperature": 0.8,
+        "top_k": 200,
+        "top_p": 0.9,
+        "num_beams": 3,
+        "repetition_penalty": 1.1,
+        "no_repeat_ngram_size": 2
+      },
+      "metrics": {
+        "token_leak_num": 0.0,
+        "keyword_count": 0.8333333333333334,
+        "keyword_hit_count": 0.0,
+        "keyword_coverage": 0.0,
+        "train_exact_copy": 0.0,
+        "format_score": 1.0,
+        "sent_count": 6.0,
+        "char_repeat": 0.22767916666666665,
+        "bigram_repeat": 0.0,
+        "unique_word_rate": 0.7723208333333332,
+        "cangtou_acc": 0.08333333333333333,
+        "rhyme_ok": 0.2708333333333333,
+        "total_score": 0.79925625
+      }
+    },
+    {
+      "sweep_id": "case_029",
+      "generated_jsonl": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\poetry-main-2926743\\sweep\\case_029\\generated_samples.jsonl",
+      "report_dir": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\evaluation\\reports\\transformer\\poetry-main-2926743_sweep\\case_029",
+      "decode_config": {
+        "temperature": 0.8,
+        "top_k": 200,
+        "top_p": 0.95,
+        "num_beams": 1,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 2
+      },
+      "metrics": {
+        "token_leak_num": 0.0,
+        "keyword_count": 0.8333333333333334,
+        "keyword_hit_count": 0.0,
+        "keyword_coverage": 0.0,
+        "train_exact_copy": 0.0,
+        "format_score": 1.0,
+        "sent_count": 6.0,
+        "char_repeat": 0.16279583333333333,
+        "bigram_repeat": 0.0,
+        "unique_word_rate": 0.8372041666666666,
+        "cangtou_acc": 0.08333333333333333,
+        "rhyme_ok": 0.2916666666666667,
+        "total_score": 0.8153583333333332
+      }
+    },
+    {
+      "sweep_id": "case_030",
+      "generated_jsonl": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\poetry-main-2926743\\sweep\\case_030\\generated_samples.jsonl",
+      "report_dir": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\evaluation\\reports\\transformer\\poetry-main-2926743_sweep\\case_030",
+      "decode_config": {
+        "temperature": 0.8,
+        "top_k": 200,
+        "top_p": 0.95,
+        "num_beams": 1,
+        "repetition_penalty": 1.1,
+        "no_repeat_ngram_size": 2
+      },
+      "metrics": {
+        "token_leak_num": 0.0,
+        "keyword_count": 0.8333333333333334,
+        "keyword_hit_count": 0.0,
+        "keyword_coverage": 0.0,
+        "train_exact_copy": 0.0,
+        "format_score": 1.0,
+        "sent_count": 6.0,
+        "char_repeat": 0.10386250000000001,
+        "bigram_repeat": 0.0,
+        "unique_word_rate": 0.8961375,
+        "cangtou_acc": 0.08333333333333333,
+        "rhyme_ok": 0.20833333333333334,
+        "total_score": 0.8146458333333332
+      }
+    },
+    {
+      "sweep_id": "case_031",
+      "generated_jsonl": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\poetry-main-2926743\\sweep\\case_031\\generated_samples.jsonl",
+      "report_dir": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\evaluation\\reports\\transformer\\poetry-main-2926743_sweep\\case_031",
+      "decode_config": {
+        "temperature": 0.8,
+        "top_k": 200,
+        "top_p": 0.95,
+        "num_beams": 3,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 2
+      },
+      "metrics": {
+        "token_leak_num": 0.0,
+        "keyword_count": 0.8333333333333334,
+        "keyword_hit_count": 0.0,
+        "keyword_coverage": 0.0,
+        "train_exact_copy": 0.0,
+        "format_score": 1.0,
+        "sent_count": 6.0,
+        "char_repeat": 0.3509645833333333,
+        "bigram_repeat": 0.0,
+        "unique_word_rate": 0.6490354166666666,
+        "cangtou_acc": 0.08333333333333333,
+        "rhyme_ok": 0.25,
+        "total_score": 0.7714729166666666
+      }
+    },
+    {
+      "sweep_id": "case_032",
+      "generated_jsonl": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\poetry-main-2926743\\sweep\\case_032\\generated_samples.jsonl",
+      "report_dir": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\evaluation\\reports\\transformer\\poetry-main-2926743_sweep\\case_032",
+      "decode_config": {
+        "temperature": 0.8,
+        "top_k": 200,
+        "top_p": 0.95,
+        "num_beams": 3,
+        "repetition_penalty": 1.1,
+        "no_repeat_ngram_size": 2
+      },
+      "metrics": {
+        "token_leak_num": 0.0,
+        "keyword_count": 0.8333333333333334,
+        "keyword_hit_count": 0.0,
+        "keyword_coverage": 0.0,
+        "train_exact_copy": 0.0,
+        "format_score": 1.0,
+        "sent_count": 6.0,
+        "char_repeat": 0.22767916666666665,
+        "bigram_repeat": 0.0,
+        "unique_word_rate": 0.7723208333333332,
+        "cangtou_acc": 0.08333333333333333,
+        "rhyme_ok": 0.2708333333333333,
+        "total_score": 0.79925625
+      }
+    },
+    {
+      "sweep_id": "case_033",
+      "generated_jsonl": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\poetry-main-2926743\\sweep\\case_033\\generated_samples.jsonl",
+      "report_dir": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\evaluation\\reports\\transformer\\poetry-main-2926743_sweep\\case_033",
+      "decode_config": {
+        "temperature": 0.8,
+        "top_k": 200,
+        "top_p": 1.0,
+        "num_beams": 1,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 2
+      },
+      "metrics": {
+        "token_leak_num": 0.0,
+        "keyword_count": 0.8333333333333334,
+        "keyword_hit_count": 0.0,
+        "keyword_coverage": 0.0,
+        "train_exact_copy": 0.0,
+        "format_score": 1.0,
+        "sent_count": 6.0,
+        "char_repeat": 0.1529,
+        "bigram_repeat": 0.0,
+        "unique_word_rate": 0.8471000000000001,
+        "cangtou_acc": 0.08333333333333333,
+        "rhyme_ok": 0.2916666666666667,
+        "total_score": 0.8173374999999999
+      }
+    },
+    {
+      "sweep_id": "case_034",
+      "generated_jsonl": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\poetry-main-2926743\\sweep\\case_034\\generated_samples.jsonl",
+      "report_dir": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\evaluation\\reports\\transformer\\poetry-main-2926743_sweep\\case_034",
+      "decode_config": {
+        "temperature": 0.8,
+        "top_k": 200,
+        "top_p": 1.0,
+        "num_beams": 1,
+        "repetition_penalty": 1.1,
+        "no_repeat_ngram_size": 2
+      },
+      "metrics": {
+        "token_leak_num": 0.0,
+        "keyword_count": 0.8333333333333334,
+        "keyword_hit_count": 0.0,
+        "keyword_coverage": 0.0,
+        "train_exact_copy": 0.0,
+        "format_score": 1.0,
+        "sent_count": 6.0,
+        "char_repeat": 0.08972708333333333,
+        "bigram_repeat": 0.0,
+        "unique_word_rate": 0.9102729166666667,
+        "cangtou_acc": 0.08333333333333333,
+        "rhyme_ok": 0.20833333333333334,
+        "total_score": 0.8174729166666667
+      }
+    },
+    {
+      "sweep_id": "case_035",
+      "generated_jsonl": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\poetry-main-2926743\\sweep\\case_035\\generated_samples.jsonl",
+      "report_dir": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\evaluation\\reports\\transformer\\poetry-main-2926743_sweep\\case_035",
+      "decode_config": {
+        "temperature": 0.8,
+        "top_k": 200,
+        "top_p": 1.0,
+        "num_beams": 3,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 2
+      },
+      "metrics": {
+        "token_leak_num": 0.0,
+        "keyword_count": 0.8333333333333334,
+        "keyword_hit_count": 0.0,
+        "keyword_coverage": 0.0,
+        "train_exact_copy": 0.0,
+        "format_score": 1.0,
+        "sent_count": 6.0,
+        "char_repeat": 0.3509645833333333,
+        "bigram_repeat": 0.0,
+        "unique_word_rate": 0.6490354166666666,
+        "cangtou_acc": 0.08333333333333333,
+        "rhyme_ok": 0.25,
+        "total_score": 0.7714729166666666
+      }
+    },
+    {
+      "sweep_id": "case_036",
+      "generated_jsonl": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\poetry-main-2926743\\sweep\\case_036\\generated_samples.jsonl",
+      "report_dir": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\evaluation\\reports\\transformer\\poetry-main-2926743_sweep\\case_036",
+      "decode_config": {
+        "temperature": 0.8,
+        "top_k": 200,
+        "top_p": 1.0,
+        "num_beams": 3,
+        "repetition_penalty": 1.1,
+        "no_repeat_ngram_size": 2
+      },
+      "metrics": {
+        "token_leak_num": 0.0,
+        "keyword_count": 0.8333333333333334,
+        "keyword_hit_count": 0.0,
+        "keyword_coverage": 0.0,
+        "train_exact_copy": 0.0,
+        "format_score": 1.0,
+        "sent_count": 6.0,
+        "char_repeat": 0.22767916666666665,
+        "bigram_repeat": 0.0,
+        "unique_word_rate": 0.7723208333333332,
+        "cangtou_acc": 0.08333333333333333,
+        "rhyme_ok": 0.2708333333333333,
+        "total_score": 0.79925625
+      }
+    },
+    {
+      "sweep_id": "case_037",
+      "generated_jsonl": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\poetry-main-2926743\\sweep\\case_037\\generated_samples.jsonl",
+      "report_dir": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\evaluation\\reports\\transformer\\poetry-main-2926743_sweep\\case_037",
+      "decode_config": {
+        "temperature": 0.9,
+        "top_k": 50,
+        "top_p": 0.9,
+        "num_beams": 1,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 2
+      },
+      "metrics": {
+        "token_leak_num": 0.0,
+        "keyword_count": 0.8333333333333334,
+        "keyword_hit_count": 0.0,
+        "keyword_coverage": 0.0,
+        "train_exact_copy": 0.0,
+        "format_score": 1.0,
+        "sent_count": 6.0,
+        "char_repeat": 0.19709374999999998,
+        "bigram_repeat": 0.0,
+        "unique_word_rate": 0.8029062499999999,
+        "cangtou_acc": 0.08333333333333333,
+        "rhyme_ok": 0.2708333333333333,
+        "total_score": 0.8053770833333332
+      }
+    },
+    {
+      "sweep_id": "case_038",
+      "generated_jsonl": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\poetry-main-2926743\\sweep\\case_038\\generated_samples.jsonl",
+      "report_dir": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\evaluation\\reports\\transformer\\poetry-main-2926743_sweep\\case_038",
+      "decode_config": {
+        "temperature": 0.9,
+        "top_k": 50,
+        "top_p": 0.9,
+        "num_beams": 1,
+        "repetition_penalty": 1.1,
+        "no_repeat_ngram_size": 2
+      },
+      "metrics": {
+        "token_leak_num": 0.0,
+        "keyword_count": 0.8333333333333334,
+        "keyword_hit_count": 0.0,
+        "keyword_coverage": 0.0,
+        "train_exact_copy": 0.0,
+        "format_score": 1.0,
+        "sent_count": 6.0,
+        "char_repeat": 0.10952708333333334,
+        "bigram_repeat": 0.0,
+        "unique_word_rate": 0.8904729166666666,
+        "cangtou_acc": 0.08333333333333333,
+        "rhyme_ok": 0.25,
+        "total_score": 0.8197562499999999
+      }
+    },
+    {
+      "sweep_id": "case_039",
+      "generated_jsonl": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\poetry-main-2926743\\sweep\\case_039\\generated_samples.jsonl",
+      "report_dir": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\evaluation\\reports\\transformer\\poetry-main-2926743_sweep\\case_039",
+      "decode_config": {
+        "temperature": 0.9,
+        "top_k": 50,
+        "top_p": 0.9,
+        "num_beams": 3,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 2
+      },
+      "metrics": {
+        "token_leak_num": 0.0,
+        "keyword_count": 0.8333333333333334,
+        "keyword_hit_count": 0.0,
+        "keyword_coverage": 0.0,
+        "train_exact_copy": 0.0,
+        "format_score": 1.0,
+        "sent_count": 6.0,
+        "char_repeat": 0.3509645833333333,
+        "bigram_repeat": 0.0,
+        "unique_word_rate": 0.6490354166666666,
+        "cangtou_acc": 0.08333333333333333,
+        "rhyme_ok": 0.25,
+        "total_score": 0.7714729166666666
+      }
+    },
+    {
+      "sweep_id": "case_040",
+      "generated_jsonl": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\poetry-main-2926743\\sweep\\case_040\\generated_samples.jsonl",
+      "report_dir": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\evaluation\\reports\\transformer\\poetry-main-2926743_sweep\\case_040",
+      "decode_config": {
+        "temperature": 0.9,
+        "top_k": 50,
+        "top_p": 0.9,
+        "num_beams": 3,
+        "repetition_penalty": 1.1,
+        "no_repeat_ngram_size": 2
+      },
+      "metrics": {
+        "token_leak_num": 0.0,
+        "keyword_count": 0.8333333333333334,
+        "keyword_hit_count": 0.0,
+        "keyword_coverage": 0.0,
+        "train_exact_copy": 0.0,
+        "format_score": 1.0,
+        "sent_count": 6.0,
+        "char_repeat": 0.22767916666666665,
+        "bigram_repeat": 0.0,
+        "unique_word_rate": 0.7723208333333332,
+        "cangtou_acc": 0.08333333333333333,
+        "rhyme_ok": 0.2708333333333333,
+        "total_score": 0.79925625
+      }
+    },
+    {
+      "sweep_id": "case_041",
+      "generated_jsonl": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\poetry-main-2926743\\sweep\\case_041\\generated_samples.jsonl",
+      "report_dir": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\evaluation\\reports\\transformer\\poetry-main-2926743_sweep\\case_041",
+      "decode_config": {
+        "temperature": 0.9,
+        "top_k": 50,
+        "top_p": 0.95,
+        "num_beams": 1,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 2
+      },
+      "metrics": {
+        "token_leak_num": 0.0,
+        "keyword_count": 0.8333333333333334,
+        "keyword_hit_count": 0.0,
+        "keyword_coverage": 0.0,
+        "train_exact_copy": 0.0,
+        "format_score": 1.0,
+        "sent_count": 6.0,
+        "char_repeat": 0.17351041666666667,
+        "bigram_repeat": 0.0,
+        "unique_word_rate": 0.8264895833333332,
+        "cangtou_acc": 0.08333333333333333,
+        "rhyme_ok": 0.25,
+        "total_score": 0.8069666666666667
+      }
+    },
+    {
+      "sweep_id": "case_042",
+      "generated_jsonl": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\poetry-main-2926743\\sweep\\case_042\\generated_samples.jsonl",
+      "report_dir": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\evaluation\\reports\\transformer\\poetry-main-2926743_sweep\\case_042",
+      "decode_config": {
+        "temperature": 0.9,
+        "top_k": 50,
+        "top_p": 0.95,
+        "num_beams": 1,
+        "repetition_penalty": 1.1,
+        "no_repeat_ngram_size": 2
+      },
+      "metrics": {
+        "token_leak_num": 0.0,
+        "keyword_count": 0.8333333333333334,
+        "keyword_hit_count": 0.0,
+        "keyword_coverage": 0.0,
+        "train_exact_copy": 0.0,
+        "format_score": 1.0,
+        "sent_count": 6.0,
+        "char_repeat": 0.10520625,
+        "bigram_repeat": 0.0,
+        "unique_word_rate": 0.8947937499999999,
+        "cangtou_acc": 0.08333333333333333,
+        "rhyme_ok": 0.20833333333333334,
+        "total_score": 0.8143791666666665
+      }
+    },
+    {
+      "sweep_id": "case_043",
+      "generated_jsonl": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\poetry-main-2926743\\sweep\\case_043\\generated_samples.jsonl",
+      "report_dir": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\evaluation\\reports\\transformer\\poetry-main-2926743_sweep\\case_043",
+      "decode_config": {
+        "temperature": 0.9,
+        "top_k": 50,
+        "top_p": 0.95,
+        "num_beams": 3,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 2
+      },
+      "metrics": {
+        "token_leak_num": 0.0,
+        "keyword_count": 0.8333333333333334,
+        "keyword_hit_count": 0.0,
+        "keyword_coverage": 0.0,
+        "train_exact_copy": 0.0,
+        "format_score": 1.0,
+        "sent_count": 6.0,
+        "char_repeat": 0.3509645833333333,
+        "bigram_repeat": 0.0,
+        "unique_word_rate": 0.6490354166666666,
+        "cangtou_acc": 0.08333333333333333,
+        "rhyme_ok": 0.25,
+        "total_score": 0.7714729166666666
+      }
+    },
+    {
+      "sweep_id": "case_044",
+      "generated_jsonl": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\poetry-main-2926743\\sweep\\case_044\\generated_samples.jsonl",
+      "report_dir": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\evaluation\\reports\\transformer\\poetry-main-2926743_sweep\\case_044",
+      "decode_config": {
+        "temperature": 0.9,
+        "top_k": 50,
+        "top_p": 0.95,
+        "num_beams": 3,
+        "repetition_penalty": 1.1,
+        "no_repeat_ngram_size": 2
+      },
+      "metrics": {
+        "token_leak_num": 0.0,
+        "keyword_count": 0.8333333333333334,
+        "keyword_hit_count": 0.0,
+        "keyword_coverage": 0.0,
+        "train_exact_copy": 0.0,
+        "format_score": 1.0,
+        "sent_count": 6.0,
+        "char_repeat": 0.22767916666666665,
+        "bigram_repeat": 0.0,
+        "unique_word_rate": 0.7723208333333332,
+        "cangtou_acc": 0.08333333333333333,
+        "rhyme_ok": 0.2708333333333333,
+        "total_score": 0.79925625
+      }
+    },
+    {
+      "sweep_id": "case_045",
+      "generated_jsonl": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\poetry-main-2926743\\sweep\\case_045\\generated_samples.jsonl",
+      "report_dir": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\evaluation\\reports\\transformer\\poetry-main-2926743_sweep\\case_045",
+      "decode_config": {
+        "temperature": 0.9,
+        "top_k": 50,
+        "top_p": 1.0,
+        "num_beams": 1,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 2
+      },
+      "metrics": {
+        "token_leak_num": 0.0,
+        "keyword_count": 0.8333333333333334,
+        "keyword_hit_count": 0.0,
+        "keyword_coverage": 0.0,
+        "train_exact_copy": 0.0,
+        "format_score": 1.0,
+        "sent_count": 6.0,
+        "char_repeat": 0.14218958333333334,
+        "bigram_repeat": 0.0,
+        "unique_word_rate": 0.8578104166666666,
+        "cangtou_acc": 0.08333333333333333,
+        "rhyme_ok": 0.14583333333333334,
+        "total_score": 0.7976020833333334
+      }
+    },
+    {
+      "sweep_id": "case_046",
+      "generated_jsonl": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\poetry-main-2926743\\sweep\\case_046\\generated_samples.jsonl",
+      "report_dir": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\evaluation\\reports\\transformer\\poetry-main-2926743_sweep\\case_046",
+      "decode_config": {
+        "temperature": 0.9,
+        "top_k": 50,
+        "top_p": 1.0,
+        "num_beams": 1,
+        "repetition_penalty": 1.1,
+        "no_repeat_ngram_size": 2
+      },
+      "metrics": {
+        "token_leak_num": 0.0,
+        "keyword_count": 0.8333333333333334,
+        "keyword_hit_count": 0.0,
+        "keyword_coverage": 0.0,
+        "train_exact_copy": 0.0,
+        "format_score": 1.0,
+        "sent_count": 6.0,
+        "char_repeat": 0.10401666666666669,
+        "bigram_repeat": 0.0,
+        "unique_word_rate": 0.8959833333333332,
+        "cangtou_acc": 0.08333333333333333,
+        "rhyme_ok": 0.16666666666666666,
+        "total_score": 0.8083625
+      }
+    },
+    {
+      "sweep_id": "case_047",
+      "generated_jsonl": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\poetry-main-2926743\\sweep\\case_047\\generated_samples.jsonl",
+      "report_dir": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\evaluation\\reports\\transformer\\poetry-main-2926743_sweep\\case_047",
+      "decode_config": {
+        "temperature": 0.9,
+        "top_k": 50,
+        "top_p": 1.0,
+        "num_beams": 3,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 2
+      },
+      "metrics": {
+        "token_leak_num": 0.0,
+        "keyword_count": 0.8333333333333334,
+        "keyword_hit_count": 0.0,
+        "keyword_coverage": 0.0,
+        "train_exact_copy": 0.0,
+        "format_score": 1.0,
+        "sent_count": 6.0,
+        "char_repeat": 0.3509645833333333,
+        "bigram_repeat": 0.0,
+        "unique_word_rate": 0.6490354166666666,
+        "cangtou_acc": 0.08333333333333333,
+        "rhyme_ok": 0.25,
+        "total_score": 0.7714729166666666
+      }
+    },
+    {
+      "sweep_id": "case_048",
+      "generated_jsonl": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\poetry-main-2926743\\sweep\\case_048\\generated_samples.jsonl",
+      "report_dir": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\evaluation\\reports\\transformer\\poetry-main-2926743_sweep\\case_048",
+      "decode_config": {
+        "temperature": 0.9,
+        "top_k": 50,
+        "top_p": 1.0,
+        "num_beams": 3,
+        "repetition_penalty": 1.1,
+        "no_repeat_ngram_size": 2
+      },
+      "metrics": {
+        "token_leak_num": 0.0,
+        "keyword_count": 0.8333333333333334,
+        "keyword_hit_count": 0.0,
+        "keyword_coverage": 0.0,
+        "train_exact_copy": 0.0,
+        "format_score": 1.0,
+        "sent_count": 6.0,
+        "char_repeat": 0.22767916666666665,
+        "bigram_repeat": 0.0,
+        "unique_word_rate": 0.7723208333333332,
+        "cangtou_acc": 0.08333333333333333,
+        "rhyme_ok": 0.2708333333333333,
+        "total_score": 0.79925625
+      }
+    },
+    {
+      "sweep_id": "case_049",
+      "generated_jsonl": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\poetry-main-2926743\\sweep\\case_049\\generated_samples.jsonl",
+      "report_dir": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\evaluation\\reports\\transformer\\poetry-main-2926743_sweep\\case_049",
+      "decode_config": {
+        "temperature": 0.9,
+        "top_k": 100,
+        "top_p": 0.9,
+        "num_beams": 1,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 2
+      },
+      "metrics": {
+        "token_leak_num": 0.0,
+        "keyword_count": 0.8333333333333334,
+        "keyword_hit_count": 0.0,
+        "keyword_coverage": 0.0,
+        "train_exact_copy": 0.0,
+        "format_score": 1.0,
+        "sent_count": 6.0,
+        "char_repeat": 0.13980416666666667,
+        "bigram_repeat": 0.0,
+        "unique_word_rate": 0.8601958333333334,
+        "cangtou_acc": 0.08333333333333333,
+        "rhyme_ok": 0.2916666666666667,
+        "total_score": 0.8199541666666667
+      }
+    },
+    {
+      "sweep_id": "case_050",
+      "generated_jsonl": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\poetry-main-2926743\\sweep\\case_050\\generated_samples.jsonl",
+      "report_dir": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\evaluation\\reports\\transformer\\poetry-main-2926743_sweep\\case_050",
+      "decode_config": {
+        "temperature": 0.9,
+        "top_k": 100,
+        "top_p": 0.9,
+        "num_beams": 1,
+        "repetition_penalty": 1.1,
+        "no_repeat_ngram_size": 2
+      },
+      "metrics": {
+        "token_leak_num": 0.0,
+        "keyword_count": 0.8333333333333334,
+        "keyword_hit_count": 0.0,
+        "keyword_coverage": 0.0,
+        "train_exact_copy": 0.0,
+        "format_score": 1.0,
+        "sent_count": 6.0,
+        "char_repeat": 0.09203750000000001,
+        "bigram_repeat": 0.0,
+        "unique_word_rate": 0.9079625,
+        "cangtou_acc": 0.08333333333333333,
+        "rhyme_ok": 0.3125,
+        "total_score": 0.8326354166666666
+      }
+    },
+    {
+      "sweep_id": "case_051",
+      "generated_jsonl": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\poetry-main-2926743\\sweep\\case_051\\generated_samples.jsonl",
+      "report_dir": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\evaluation\\reports\\transformer\\poetry-main-2926743_sweep\\case_051",
+      "decode_config": {
+        "temperature": 0.9,
+        "top_k": 100,
+        "top_p": 0.9,
+        "num_beams": 3,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 2
+      },
+      "metrics": {
+        "token_leak_num": 0.0,
+        "keyword_count": 0.8333333333333334,
+        "keyword_hit_count": 0.0,
+        "keyword_coverage": 0.0,
+        "train_exact_copy": 0.0,
+        "format_score": 1.0,
+        "sent_count": 6.0,
+        "char_repeat": 0.3509645833333333,
+        "bigram_repeat": 0.0,
+        "unique_word_rate": 0.6490354166666666,
+        "cangtou_acc": 0.08333333333333333,
+        "rhyme_ok": 0.25,
+        "total_score": 0.7714729166666666
+      }
+    },
+    {
+      "sweep_id": "case_052",
+      "generated_jsonl": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\poetry-main-2926743\\sweep\\case_052\\generated_samples.jsonl",
+      "report_dir": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\evaluation\\reports\\transformer\\poetry-main-2926743_sweep\\case_052",
+      "decode_config": {
+        "temperature": 0.9,
+        "top_k": 100,
+        "top_p": 0.9,
+        "num_beams": 3,
+        "repetition_penalty": 1.1,
+        "no_repeat_ngram_size": 2
+      },
+      "metrics": {
+        "token_leak_num": 0.0,
+        "keyword_count": 0.8333333333333334,
+        "keyword_hit_count": 0.0,
+        "keyword_coverage": 0.0,
+        "train_exact_copy": 0.0,
+        "format_score": 1.0,
+        "sent_count": 6.0,
+        "char_repeat": 0.22767916666666665,
+        "bigram_repeat": 0.0,
+        "unique_word_rate": 0.7723208333333332,
+        "cangtou_acc": 0.08333333333333333,
+        "rhyme_ok": 0.2708333333333333,
+        "total_score": 0.79925625
+      }
+    },
+    {
+      "sweep_id": "case_053",
+      "generated_jsonl": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\poetry-main-2926743\\sweep\\case_053\\generated_samples.jsonl",
+      "report_dir": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\evaluation\\reports\\transformer\\poetry-main-2926743_sweep\\case_053",
+      "decode_config": {
+        "temperature": 0.9,
+        "top_k": 100,
+        "top_p": 0.95,
+        "num_beams": 1,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 2
+      },
+      "metrics": {
+        "token_leak_num": 0.0,
+        "keyword_count": 0.8333333333333334,
+        "keyword_hit_count": 0.0,
+        "keyword_coverage": 0.0,
+        "train_exact_copy": 0.0,
+        "format_score": 1.0,
+        "sent_count": 6.0,
+        "char_repeat": 0.14933125,
+        "bigram_repeat": 0.0,
+        "unique_word_rate": 0.85066875,
+        "cangtou_acc": 0.08333333333333333,
+        "rhyme_ok": 0.2708333333333333,
+        "total_score": 0.8149270833333334
+      }
+    },
+    {
+      "sweep_id": "case_054",
+      "generated_jsonl": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\poetry-main-2926743\\sweep\\case_054\\generated_samples.jsonl",
+      "report_dir": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\evaluation\\reports\\transformer\\poetry-main-2926743_sweep\\case_054",
+      "decode_config": {
+        "temperature": 0.9,
+        "top_k": 100,
+        "top_p": 0.95,
+        "num_beams": 1,
+        "repetition_penalty": 1.1,
+        "no_repeat_ngram_size": 2
+      },
+      "metrics": {
+        "token_leak_num": 0.0,
+        "keyword_count": 0.8333333333333334,
+        "keyword_hit_count": 0.0,
+        "keyword_coverage": 0.0,
+        "train_exact_copy": 0.0,
+        "format_score": 1.0,
+        "sent_count": 6.0,
+        "char_repeat": 0.09292708333333333,
+        "bigram_repeat": 0.0,
+        "unique_word_rate": 0.9070729166666668,
+        "cangtou_acc": 0.08333333333333333,
+        "rhyme_ok": 0.22916666666666666,
+        "total_score": 0.8199583333333335
+      }
+    },
+    {
+      "sweep_id": "case_055",
+      "generated_jsonl": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\poetry-main-2926743\\sweep\\case_055\\generated_samples.jsonl",
+      "report_dir": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\evaluation\\reports\\transformer\\poetry-main-2926743_sweep\\case_055",
+      "decode_config": {
+        "temperature": 0.9,
+        "top_k": 100,
+        "top_p": 0.95,
+        "num_beams": 3,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 2
+      },
+      "metrics": {
+        "token_leak_num": 0.0,
+        "keyword_count": 0.8333333333333334,
+        "keyword_hit_count": 0.0,
+        "keyword_coverage": 0.0,
+        "train_exact_copy": 0.0,
+        "format_score": 1.0,
+        "sent_count": 6.0,
+        "char_repeat": 0.3509645833333333,
+        "bigram_repeat": 0.0,
+        "unique_word_rate": 0.6490354166666666,
+        "cangtou_acc": 0.08333333333333333,
+        "rhyme_ok": 0.25,
+        "total_score": 0.7714729166666666
+      }
+    },
+    {
+      "sweep_id": "case_056",
+      "generated_jsonl": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\poetry-main-2926743\\sweep\\case_056\\generated_samples.jsonl",
+      "report_dir": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\evaluation\\reports\\transformer\\poetry-main-2926743_sweep\\case_056",
+      "decode_config": {
+        "temperature": 0.9,
+        "top_k": 100,
+        "top_p": 0.95,
+        "num_beams": 3,
+        "repetition_penalty": 1.1,
+        "no_repeat_ngram_size": 2
+      },
+      "metrics": {
+        "token_leak_num": 0.0,
+        "keyword_count": 0.8333333333333334,
+        "keyword_hit_count": 0.0,
+        "keyword_coverage": 0.0,
+        "train_exact_copy": 0.0,
+        "format_score": 1.0,
+        "sent_count": 6.0,
+        "char_repeat": 0.22767916666666665,
+        "bigram_repeat": 0.0,
+        "unique_word_rate": 0.7723208333333332,
+        "cangtou_acc": 0.08333333333333333,
+        "rhyme_ok": 0.2708333333333333,
+        "total_score": 0.79925625
+      }
+    },
+    {
+      "sweep_id": "case_057",
+      "generated_jsonl": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\poetry-main-2926743\\sweep\\case_057\\generated_samples.jsonl",
+      "report_dir": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\evaluation\\reports\\transformer\\poetry-main-2926743_sweep\\case_057",
+      "decode_config": {
+        "temperature": 0.9,
+        "top_k": 100,
+        "top_p": 1.0,
+        "num_beams": 1,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 2
+      },
+      "metrics": {
+        "token_leak_num": 0.0,
+        "keyword_count": 0.8333333333333334,
+        "keyword_hit_count": 0.0,
+        "keyword_coverage": 0.0,
+        "train_exact_copy": 0.0,
+        "format_score": 1.0,
+        "sent_count": 6.0,
+        "char_repeat": 0.15059166666666665,
+        "bigram_repeat": 0.0,
+        "unique_word_rate": 0.8494083333333332,
+        "cangtou_acc": 0.08333333333333333,
+        "rhyme_ok": 0.3125,
+        "total_score": 0.820925
+      }
+    },
+    {
+      "sweep_id": "case_058",
+      "generated_jsonl": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\poetry-main-2926743\\sweep\\case_058\\generated_samples.jsonl",
+      "report_dir": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\evaluation\\reports\\transformer\\poetry-main-2926743_sweep\\case_058",
+      "decode_config": {
+        "temperature": 0.9,
+        "top_k": 100,
+        "top_p": 1.0,
+        "num_beams": 1,
+        "repetition_penalty": 1.1,
+        "no_repeat_ngram_size": 2
+      },
+      "metrics": {
+        "token_leak_num": 0.0,
+        "keyword_count": 0.8333333333333334,
+        "keyword_hit_count": 0.0,
+        "keyword_coverage": 0.0,
+        "train_exact_copy": 0.0,
+        "format_score": 1.0,
+        "sent_count": 6.0,
+        "char_repeat": 0.08623333333333333,
+        "bigram_repeat": 0.0,
+        "unique_word_rate": 0.9137666666666666,
+        "cangtou_acc": 0.08333333333333333,
+        "rhyme_ok": 0.3333333333333333,
+        "total_score": 0.8369166666666666
+      }
+    },
+    {
+      "sweep_id": "case_059",
+      "generated_jsonl": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\poetry-main-2926743\\sweep\\case_059\\generated_samples.jsonl",
+      "report_dir": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\evaluation\\reports\\transformer\\poetry-main-2926743_sweep\\case_059",
+      "decode_config": {
+        "temperature": 0.9,
+        "top_k": 100,
+        "top_p": 1.0,
+        "num_beams": 3,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 2
+      },
+      "metrics": {
+        "token_leak_num": 0.0,
+        "keyword_count": 0.8333333333333334,
+        "keyword_hit_count": 0.0,
+        "keyword_coverage": 0.0,
+        "train_exact_copy": 0.0,
+        "format_score": 1.0,
+        "sent_count": 6.0,
+        "char_repeat": 0.3509645833333333,
+        "bigram_repeat": 0.0,
+        "unique_word_rate": 0.6490354166666666,
+        "cangtou_acc": 0.08333333333333333,
+        "rhyme_ok": 0.25,
+        "total_score": 0.7714729166666666
+      }
+    },
+    {
+      "sweep_id": "case_060",
+      "generated_jsonl": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\poetry-main-2926743\\sweep\\case_060\\generated_samples.jsonl",
+      "report_dir": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\evaluation\\reports\\transformer\\poetry-main-2926743_sweep\\case_060",
+      "decode_config": {
+        "temperature": 0.9,
+        "top_k": 100,
+        "top_p": 1.0,
+        "num_beams": 3,
+        "repetition_penalty": 1.1,
+        "no_repeat_ngram_size": 2
+      },
+      "metrics": {
+        "token_leak_num": 0.0,
+        "keyword_count": 0.8333333333333334,
+        "keyword_hit_count": 0.0,
+        "keyword_coverage": 0.0,
+        "train_exact_copy": 0.0,
+        "format_score": 1.0,
+        "sent_count": 6.0,
+        "char_repeat": 0.22767916666666665,
+        "bigram_repeat": 0.0,
+        "unique_word_rate": 0.7723208333333332,
+        "cangtou_acc": 0.08333333333333333,
+        "rhyme_ok": 0.2708333333333333,
+        "total_score": 0.79925625
+      }
+    },
+    {
+      "sweep_id": "case_061",
+      "generated_jsonl": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\poetry-main-2926743\\sweep\\case_061\\generated_samples.jsonl",
+      "report_dir": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\evaluation\\reports\\transformer\\poetry-main-2926743_sweep\\case_061",
+      "decode_config": {
+        "temperature": 0.9,
+        "top_k": 200,
+        "top_p": 0.9,
+        "num_beams": 1,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 2
+      },
+      "metrics": {
+        "token_leak_num": 0.0,
+        "keyword_count": 0.8333333333333334,
+        "keyword_hit_count": 0.0,
+        "keyword_coverage": 0.0,
+        "train_exact_copy": 0.0,
+        "format_score": 1.0,
+        "sent_count": 6.0,
+        "char_repeat": 0.13355625000000002,
+        "bigram_repeat": 0.0,
+        "unique_word_rate": 0.8664437500000001,
+        "cangtou_acc": 0.08333333333333333,
+        "rhyme_ok": 0.3125,
+        "total_score": 0.8243312499999998
+      }
+    },
+    {
+      "sweep_id": "case_062",
+      "generated_jsonl": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\poetry-main-2926743\\sweep\\case_062\\generated_samples.jsonl",
+      "report_dir": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\evaluation\\reports\\transformer\\poetry-main-2926743_sweep\\case_062",
+      "decode_config": {
+        "temperature": 0.9,
+        "top_k": 200,
+        "top_p": 0.9,
+        "num_beams": 1,
+        "repetition_penalty": 1.1,
+        "no_repeat_ngram_size": 2
+      },
+      "metrics": {
+        "token_leak_num": 0.0,
+        "keyword_count": 0.8333333333333334,
+        "keyword_hit_count": 0.0,
+        "keyword_coverage": 0.0,
+        "train_exact_copy": 0.0,
+        "format_score": 1.0,
+        "sent_count": 6.0,
+        "char_repeat": 0.08035624999999999,
+        "bigram_repeat": 0.0,
+        "unique_word_rate": 0.91964375,
+        "cangtou_acc": 0.08333333333333333,
+        "rhyme_ok": 0.3333333333333333,
+        "total_score": 0.8380958333333334
+      }
+    },
+    {
+      "sweep_id": "case_063",
+      "generated_jsonl": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\poetry-main-2926743\\sweep\\case_063\\generated_samples.jsonl",
+      "report_dir": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\evaluation\\reports\\transformer\\poetry-main-2926743_sweep\\case_063",
+      "decode_config": {
+        "temperature": 0.9,
+        "top_k": 200,
+        "top_p": 0.9,
+        "num_beams": 3,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 2
+      },
+      "metrics": {
+        "token_leak_num": 0.0,
+        "keyword_count": 0.8333333333333334,
+        "keyword_hit_count": 0.0,
+        "keyword_coverage": 0.0,
+        "train_exact_copy": 0.0,
+        "format_score": 1.0,
+        "sent_count": 6.0,
+        "char_repeat": 0.3509645833333333,
+        "bigram_repeat": 0.0,
+        "unique_word_rate": 0.6490354166666666,
+        "cangtou_acc": 0.08333333333333333,
+        "rhyme_ok": 0.25,
+        "total_score": 0.7714729166666666
+      }
+    },
+    {
+      "sweep_id": "case_064",
+      "generated_jsonl": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\poetry-main-2926743\\sweep\\case_064\\generated_samples.jsonl",
+      "report_dir": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\evaluation\\reports\\transformer\\poetry-main-2926743_sweep\\case_064",
+      "decode_config": {
+        "temperature": 0.9,
+        "top_k": 200,
+        "top_p": 0.9,
+        "num_beams": 3,
+        "repetition_penalty": 1.1,
+        "no_repeat_ngram_size": 2
+      },
+      "metrics": {
+        "token_leak_num": 0.0,
+        "keyword_count": 0.8333333333333334,
+        "keyword_hit_count": 0.0,
+        "keyword_coverage": 0.0,
+        "train_exact_copy": 0.0,
+        "format_score": 1.0,
+        "sent_count": 6.0,
+        "char_repeat": 0.22767916666666665,
+        "bigram_repeat": 0.0,
+        "unique_word_rate": 0.7723208333333332,
+        "cangtou_acc": 0.08333333333333333,
+        "rhyme_ok": 0.2708333333333333,
+        "total_score": 0.79925625
+      }
+    },
+    {
+      "sweep_id": "case_065",
+      "generated_jsonl": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\poetry-main-2926743\\sweep\\case_065\\generated_samples.jsonl",
+      "report_dir": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\evaluation\\reports\\transformer\\poetry-main-2926743_sweep\\case_065",
+      "decode_config": {
+        "temperature": 0.9,
+        "top_k": 200,
+        "top_p": 0.95,
+        "num_beams": 1,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 2
+      },
+      "metrics": {
+        "token_leak_num": 0.0,
+        "keyword_count": 0.8333333333333334,
+        "keyword_hit_count": 0.0,
+        "keyword_coverage": 0.0,
+        "train_exact_copy": 0.0,
+        "format_score": 1.0,
+        "sent_count": 6.0,
+        "char_repeat": 0.12752291666666668,
+        "bigram_repeat": 0.0,
+        "unique_word_rate": 0.8724770833333334,
+        "cangtou_acc": 0.08333333333333333,
+        "rhyme_ok": 0.2708333333333333,
+        "total_score": 0.8192895833333335
+      }
+    },
+    {
+      "sweep_id": "case_066",
+      "generated_jsonl": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\poetry-main-2926743\\sweep\\case_066\\generated_samples.jsonl",
+      "report_dir": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\evaluation\\reports\\transformer\\poetry-main-2926743_sweep\\case_066",
+      "decode_config": {
+        "temperature": 0.9,
+        "top_k": 200,
+        "top_p": 0.95,
+        "num_beams": 1,
+        "repetition_penalty": 1.1,
+        "no_repeat_ngram_size": 2
+      },
+      "metrics": {
+        "token_leak_num": 0.0,
+        "keyword_count": 0.8333333333333334,
+        "keyword_hit_count": 0.0,
+        "keyword_coverage": 0.0,
+        "train_exact_copy": 0.0,
+        "format_score": 1.0,
+        "sent_count": 6.0,
+        "char_repeat": 0.08094583333333334,
+        "bigram_repeat": 0.0,
+        "unique_word_rate": 0.9190541666666666,
+        "cangtou_acc": 0.08333333333333333,
+        "rhyme_ok": 0.2708333333333333,
+        "total_score": 0.8286041666666667
+      }
+    },
+    {
+      "sweep_id": "case_067",
+      "generated_jsonl": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\poetry-main-2926743\\sweep\\case_067\\generated_samples.jsonl",
+      "report_dir": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\evaluation\\reports\\transformer\\poetry-main-2926743_sweep\\case_067",
+      "decode_config": {
+        "temperature": 0.9,
+        "top_k": 200,
+        "top_p": 0.95,
+        "num_beams": 3,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 2
+      },
+      "metrics": {
+        "token_leak_num": 0.0,
+        "keyword_count": 0.8333333333333334,
+        "keyword_hit_count": 0.0,
+        "keyword_coverage": 0.0,
+        "train_exact_copy": 0.0,
+        "format_score": 1.0,
+        "sent_count": 6.0,
+        "char_repeat": 0.3509645833333333,
+        "bigram_repeat": 0.0,
+        "unique_word_rate": 0.6490354166666666,
+        "cangtou_acc": 0.08333333333333333,
+        "rhyme_ok": 0.25,
+        "total_score": 0.7714729166666666
+      }
+    },
+    {
+      "sweep_id": "case_068",
+      "generated_jsonl": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\poetry-main-2926743\\sweep\\case_068\\generated_samples.jsonl",
+      "report_dir": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\evaluation\\reports\\transformer\\poetry-main-2926743_sweep\\case_068",
+      "decode_config": {
+        "temperature": 0.9,
+        "top_k": 200,
+        "top_p": 0.95,
+        "num_beams": 3,
+        "repetition_penalty": 1.1,
+        "no_repeat_ngram_size": 2
+      },
+      "metrics": {
+        "token_leak_num": 0.0,
+        "keyword_count": 0.8333333333333334,
+        "keyword_hit_count": 0.0,
+        "keyword_coverage": 0.0,
+        "train_exact_copy": 0.0,
+        "format_score": 1.0,
+        "sent_count": 6.0,
+        "char_repeat": 0.22767916666666665,
+        "bigram_repeat": 0.0,
+        "unique_word_rate": 0.7723208333333332,
+        "cangtou_acc": 0.08333333333333333,
+        "rhyme_ok": 0.2708333333333333,
+        "total_score": 0.79925625
+      }
+    },
+    {
+      "sweep_id": "case_069",
+      "generated_jsonl": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\poetry-main-2926743\\sweep\\case_069\\generated_samples.jsonl",
+      "report_dir": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\evaluation\\reports\\transformer\\poetry-main-2926743_sweep\\case_069",
+      "decode_config": {
+        "temperature": 0.9,
+        "top_k": 200,
+        "top_p": 1.0,
+        "num_beams": 1,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 2
+      },
+      "metrics": {
+        "token_leak_num": 0.0,
+        "keyword_count": 0.8333333333333334,
+        "keyword_hit_count": 0.0,
+        "keyword_coverage": 0.0,
+        "train_exact_copy": 0.0,
+        "format_score": 1.0,
+        "sent_count": 6.0,
+        "char_repeat": 0.13154375,
+        "bigram_repeat": 0.0,
+        "unique_word_rate": 0.86845625,
+        "cangtou_acc": 0.08333333333333333,
+        "rhyme_ok": 0.25,
+        "total_score": 0.8153604166666667
+      }
+    },
+    {
+      "sweep_id": "case_070",
+      "generated_jsonl": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\poetry-main-2926743\\sweep\\case_070\\generated_samples.jsonl",
+      "report_dir": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\evaluation\\reports\\transformer\\poetry-main-2926743_sweep\\case_070",
+      "decode_config": {
+        "temperature": 0.9,
+        "top_k": 200,
+        "top_p": 1.0,
+        "num_beams": 1,
+        "repetition_penalty": 1.1,
+        "no_repeat_ngram_size": 2
+      },
+      "metrics": {
+        "token_leak_num": 0.0,
+        "keyword_count": 0.8333333333333334,
+        "keyword_hit_count": 0.0,
+        "keyword_coverage": 0.0,
+        "train_exact_copy": 0.0,
+        "format_score": 1.0,
+        "sent_count": 6.0,
+        "char_repeat": 0.06792708333333333,
+        "bigram_repeat": 0.0,
+        "unique_word_rate": 0.9320729166666667,
+        "cangtou_acc": 0.08333333333333333,
+        "rhyme_ok": 0.20833333333333334,
+        "total_score": 0.8218354166666666
+      }
+    },
+    {
+      "sweep_id": "case_071",
+      "generated_jsonl": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\poetry-main-2926743\\sweep\\case_071\\generated_samples.jsonl",
+      "report_dir": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\evaluation\\reports\\transformer\\poetry-main-2926743_sweep\\case_071",
+      "decode_config": {
+        "temperature": 0.9,
+        "top_k": 200,
+        "top_p": 1.0,
+        "num_beams": 3,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 2
+      },
+      "metrics": {
+        "token_leak_num": 0.0,
+        "keyword_count": 0.8333333333333334,
+        "keyword_hit_count": 0.0,
+        "keyword_coverage": 0.0,
+        "train_exact_copy": 0.0,
+        "format_score": 1.0,
+        "sent_count": 6.0,
+        "char_repeat": 0.3509645833333333,
+        "bigram_repeat": 0.0,
+        "unique_word_rate": 0.6490354166666666,
+        "cangtou_acc": 0.08333333333333333,
+        "rhyme_ok": 0.25,
+        "total_score": 0.7714729166666666
+      }
+    },
+    {
+      "sweep_id": "case_072",
+      "generated_jsonl": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\poetry-main-2926743\\sweep\\case_072\\generated_samples.jsonl",
+      "report_dir": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\evaluation\\reports\\transformer\\poetry-main-2926743_sweep\\case_072",
+      "decode_config": {
+        "temperature": 0.9,
+        "top_k": 200,
+        "top_p": 1.0,
+        "num_beams": 3,
+        "repetition_penalty": 1.1,
+        "no_repeat_ngram_size": 2
+      },
+      "metrics": {
+        "token_leak_num": 0.0,
+        "keyword_count": 0.8333333333333334,
+        "keyword_hit_count": 0.0,
+        "keyword_coverage": 0.0,
+        "train_exact_copy": 0.0,
+        "format_score": 1.0,
+        "sent_count": 6.0,
+        "char_repeat": 0.22767916666666665,
+        "bigram_repeat": 0.0,
+        "unique_word_rate": 0.7723208333333332,
+        "cangtou_acc": 0.08333333333333333,
+        "rhyme_ok": 0.2708333333333333,
+        "total_score": 0.79925625
+      }
+    },
+    {
+      "sweep_id": "case_073",
+      "generated_jsonl": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\poetry-main-2926743\\sweep\\case_073\\generated_samples.jsonl",
+      "report_dir": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\evaluation\\reports\\transformer\\poetry-main-2926743_sweep\\case_073",
+      "decode_config": {
+        "temperature": 1.0,
+        "top_k": 50,
+        "top_p": 0.9,
+        "num_beams": 1,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 2
+      },
+      "metrics": {
+        "token_leak_num": 0.0,
+        "keyword_count": 0.8333333333333334,
+        "keyword_hit_count": 0.0,
+        "keyword_coverage": 0.0,
+        "train_exact_copy": 0.0,
+        "format_score": 1.0,
+        "sent_count": 6.0,
+        "char_repeat": 0.17276458333333333,
+        "bigram_repeat": 0.0,
+        "unique_word_rate": 0.8272354166666668,
+        "cangtou_acc": 0.08333333333333333,
+        "rhyme_ok": 0.2708333333333333,
+        "total_score": 0.8102416666666666
+      }
+    },
+    {
+      "sweep_id": "case_074",
+      "generated_jsonl": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\poetry-main-2926743\\sweep\\case_074\\generated_samples.jsonl",
+      "report_dir": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\evaluation\\reports\\transformer\\poetry-main-2926743_sweep\\case_074",
+      "decode_config": {
+        "temperature": 1.0,
+        "top_k": 50,
+        "top_p": 0.9,
+        "num_beams": 1,
+        "repetition_penalty": 1.1,
+        "no_repeat_ngram_size": 2
+      },
+      "metrics": {
+        "token_leak_num": 0.0,
+        "keyword_count": 0.8333333333333334,
+        "keyword_hit_count": 0.0,
+        "keyword_coverage": 0.0,
+        "train_exact_copy": 0.0,
+        "format_score": 1.0,
+        "sent_count": 6.0,
+        "char_repeat": 0.10438541666666667,
+        "bigram_repeat": 0.0,
+        "unique_word_rate": 0.8956145833333333,
+        "cangtou_acc": 0.08333333333333333,
+        "rhyme_ok": 0.2708333333333333,
+        "total_score": 0.8239145833333333
+      }
+    },
+    {
+      "sweep_id": "case_075",
+      "generated_jsonl": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\poetry-main-2926743\\sweep\\case_075\\generated_samples.jsonl",
+      "report_dir": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\evaluation\\reports\\transformer\\poetry-main-2926743_sweep\\case_075",
+      "decode_config": {
+        "temperature": 1.0,
+        "top_k": 50,
+        "top_p": 0.9,
+        "num_beams": 3,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 2
+      },
+      "metrics": {
+        "token_leak_num": 0.0,
+        "keyword_count": 0.8333333333333334,
+        "keyword_hit_count": 0.0,
+        "keyword_coverage": 0.0,
+        "train_exact_copy": 0.0,
+        "format_score": 1.0,
+        "sent_count": 6.0,
+        "char_repeat": 0.3509645833333333,
+        "bigram_repeat": 0.0,
+        "unique_word_rate": 0.6490354166666666,
+        "cangtou_acc": 0.08333333333333333,
+        "rhyme_ok": 0.25,
+        "total_score": 0.7714729166666666
+      }
+    },
+    {
+      "sweep_id": "case_076",
+      "generated_jsonl": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\poetry-main-2926743\\sweep\\case_076\\generated_samples.jsonl",
+      "report_dir": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\evaluation\\reports\\transformer\\poetry-main-2926743_sweep\\case_076",
+      "decode_config": {
+        "temperature": 1.0,
+        "top_k": 50,
+        "top_p": 0.9,
+        "num_beams": 3,
+        "repetition_penalty": 1.1,
+        "no_repeat_ngram_size": 2
+      },
+      "metrics": {
+        "token_leak_num": 0.0,
+        "keyword_count": 0.8333333333333334,
+        "keyword_hit_count": 0.0,
+        "keyword_coverage": 0.0,
+        "train_exact_copy": 0.0,
+        "format_score": 1.0,
+        "sent_count": 6.0,
+        "char_repeat": 0.22767916666666665,
+        "bigram_repeat": 0.0,
+        "unique_word_rate": 0.7723208333333332,
+        "cangtou_acc": 0.08333333333333333,
+        "rhyme_ok": 0.2708333333333333,
+        "total_score": 0.79925625
+      }
+    },
+    {
+      "sweep_id": "case_077",
+      "generated_jsonl": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\poetry-main-2926743\\sweep\\case_077\\generated_samples.jsonl",
+      "report_dir": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\evaluation\\reports\\transformer\\poetry-main-2926743_sweep\\case_077",
+      "decode_config": {
+        "temperature": 1.0,
+        "top_k": 50,
+        "top_p": 0.95,
+        "num_beams": 1,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 2
+      },
+      "metrics": {
+        "token_leak_num": 0.0,
+        "keyword_count": 0.8333333333333334,
+        "keyword_hit_count": 0.0,
+        "keyword_coverage": 0.0,
+        "train_exact_copy": 0.0,
+        "format_score": 1.0,
+        "sent_count": 6.0,
+        "char_repeat": 0.16041666666666665,
+        "bigram_repeat": 0.0,
+        "unique_word_rate": 0.8395833333333332,
+        "cangtou_acc": 0.08333333333333333,
+        "rhyme_ok": 0.1875,
+        "total_score": 0.8002041666666667
+      }
+    },
+    {
+      "sweep_id": "case_078",
+      "generated_jsonl": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\poetry-main-2926743\\sweep\\case_078\\generated_samples.jsonl",
+      "report_dir": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\evaluation\\reports\\transformer\\poetry-main-2926743_sweep\\case_078",
+      "decode_config": {
+        "temperature": 1.0,
+        "top_k": 50,
+        "top_p": 0.95,
+        "num_beams": 1,
+        "repetition_penalty": 1.1,
+        "no_repeat_ngram_size": 2
+      },
+      "metrics": {
+        "token_leak_num": 0.0,
+        "keyword_count": 0.8333333333333334,
+        "keyword_hit_count": 0.0,
+        "keyword_coverage": 0.0,
+        "train_exact_copy": 0.0,
+        "format_score": 1.0,
+        "sent_count": 6.0,
+        "char_repeat": 0.11249791666666668,
+        "bigram_repeat": 0.0,
+        "unique_word_rate": 0.8875020833333332,
+        "cangtou_acc": 0.08333333333333333,
+        "rhyme_ok": 0.25,
+        "total_score": 0.8191666666666665
+      }
+    },
+    {
+      "sweep_id": "case_079",
+      "generated_jsonl": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\poetry-main-2926743\\sweep\\case_079\\generated_samples.jsonl",
+      "report_dir": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\evaluation\\reports\\transformer\\poetry-main-2926743_sweep\\case_079",
+      "decode_config": {
+        "temperature": 1.0,
+        "top_k": 50,
+        "top_p": 0.95,
+        "num_beams": 3,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 2
+      },
+      "metrics": {
+        "token_leak_num": 0.0,
+        "keyword_count": 0.8333333333333334,
+        "keyword_hit_count": 0.0,
+        "keyword_coverage": 0.0,
+        "train_exact_copy": 0.0,
+        "format_score": 1.0,
+        "sent_count": 6.0,
+        "char_repeat": 0.3509645833333333,
+        "bigram_repeat": 0.0,
+        "unique_word_rate": 0.6490354166666666,
+        "cangtou_acc": 0.08333333333333333,
+        "rhyme_ok": 0.25,
+        "total_score": 0.7714729166666666
+      }
+    },
+    {
+      "sweep_id": "case_080",
+      "generated_jsonl": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\poetry-main-2926743\\sweep\\case_080\\generated_samples.jsonl",
+      "report_dir": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\evaluation\\reports\\transformer\\poetry-main-2926743_sweep\\case_080",
+      "decode_config": {
+        "temperature": 1.0,
+        "top_k": 50,
+        "top_p": 0.95,
+        "num_beams": 3,
+        "repetition_penalty": 1.1,
+        "no_repeat_ngram_size": 2
+      },
+      "metrics": {
+        "token_leak_num": 0.0,
+        "keyword_count": 0.8333333333333334,
+        "keyword_hit_count": 0.0,
+        "keyword_coverage": 0.0,
+        "train_exact_copy": 0.0,
+        "format_score": 1.0,
+        "sent_count": 6.0,
+        "char_repeat": 0.22767916666666665,
+        "bigram_repeat": 0.0,
+        "unique_word_rate": 0.7723208333333332,
+        "cangtou_acc": 0.08333333333333333,
+        "rhyme_ok": 0.2708333333333333,
+        "total_score": 0.79925625
+      }
+    },
+    {
+      "sweep_id": "case_081",
+      "generated_jsonl": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\poetry-main-2926743\\sweep\\case_081\\generated_samples.jsonl",
+      "report_dir": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\evaluation\\reports\\transformer\\poetry-main-2926743_sweep\\case_081",
+      "decode_config": {
+        "temperature": 1.0,
+        "top_k": 50,
+        "top_p": 1.0,
+        "num_beams": 1,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 2
+      },
+      "metrics": {
+        "token_leak_num": 0.0,
+        "keyword_count": 0.8333333333333334,
+        "keyword_hit_count": 0.0,
+        "keyword_coverage": 0.0,
+        "train_exact_copy": 0.0,
+        "format_score": 1.0,
+        "sent_count": 6.0,
+        "char_repeat": 0.15423541666666665,
+        "bigram_repeat": 0.0,
+        "unique_word_rate": 0.8457645833333333,
+        "cangtou_acc": 0.08333333333333333,
+        "rhyme_ok": 0.2708333333333333,
+        "total_score": 0.8139479166666668
+      }
+    },
+    {
+      "sweep_id": "case_082",
+      "generated_jsonl": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\poetry-main-2926743\\sweep\\case_082\\generated_samples.jsonl",
+      "report_dir": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\evaluation\\reports\\transformer\\poetry-main-2926743_sweep\\case_082",
+      "decode_config": {
+        "temperature": 1.0,
+        "top_k": 50,
+        "top_p": 1.0,
+        "num_beams": 1,
+        "repetition_penalty": 1.1,
+        "no_repeat_ngram_size": 2
+      },
+      "metrics": {
+        "token_leak_num": 0.0,
+        "keyword_count": 0.8333333333333334,
+        "keyword_hit_count": 0.0,
+        "keyword_coverage": 0.0,
+        "train_exact_copy": 0.0,
+        "format_score": 1.0,
+        "sent_count": 6.0,
+        "char_repeat": 0.09754375,
+        "bigram_repeat": 0.0,
+        "unique_word_rate": 0.9024562500000001,
+        "cangtou_acc": 0.08333333333333333,
+        "rhyme_ok": 0.25,
+        "total_score": 0.8221583333333333
+      }
+    },
+    {
+      "sweep_id": "case_083",
+      "generated_jsonl": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\poetry-main-2926743\\sweep\\case_083\\generated_samples.jsonl",
+      "report_dir": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\evaluation\\reports\\transformer\\poetry-main-2926743_sweep\\case_083",
+      "decode_config": {
+        "temperature": 1.0,
+        "top_k": 50,
+        "top_p": 1.0,
+        "num_beams": 3,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 2
+      },
+      "metrics": {
+        "token_leak_num": 0.0,
+        "keyword_count": 0.8333333333333334,
+        "keyword_hit_count": 0.0,
+        "keyword_coverage": 0.0,
+        "train_exact_copy": 0.0,
+        "format_score": 1.0,
+        "sent_count": 6.0,
+        "char_repeat": 0.3509645833333333,
+        "bigram_repeat": 0.0,
+        "unique_word_rate": 0.6490354166666666,
+        "cangtou_acc": 0.08333333333333333,
+        "rhyme_ok": 0.25,
+        "total_score": 0.7714729166666666
+      }
+    },
+    {
+      "sweep_id": "case_084",
+      "generated_jsonl": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\poetry-main-2926743\\sweep\\case_084\\generated_samples.jsonl",
+      "report_dir": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\evaluation\\reports\\transformer\\poetry-main-2926743_sweep\\case_084",
+      "decode_config": {
+        "temperature": 1.0,
+        "top_k": 50,
+        "top_p": 1.0,
+        "num_beams": 3,
+        "repetition_penalty": 1.1,
+        "no_repeat_ngram_size": 2
+      },
+      "metrics": {
+        "token_leak_num": 0.0,
+        "keyword_count": 0.8333333333333334,
+        "keyword_hit_count": 0.0,
+        "keyword_coverage": 0.0,
+        "train_exact_copy": 0.0,
+        "format_score": 1.0,
+        "sent_count": 6.0,
+        "char_repeat": 0.22767916666666665,
+        "bigram_repeat": 0.0,
+        "unique_word_rate": 0.7723208333333332,
+        "cangtou_acc": 0.08333333333333333,
+        "rhyme_ok": 0.2708333333333333,
+        "total_score": 0.79925625
+      }
+    },
+    {
+      "sweep_id": "case_085",
+      "generated_jsonl": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\poetry-main-2926743\\sweep\\case_085\\generated_samples.jsonl",
+      "report_dir": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\evaluation\\reports\\transformer\\poetry-main-2926743_sweep\\case_085",
+      "decode_config": {
+        "temperature": 1.0,
+        "top_k": 100,
+        "top_p": 0.9,
+        "num_beams": 1,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 2
+      },
+      "metrics": {
+        "token_leak_num": 0.0,
+        "keyword_count": 0.8333333333333334,
+        "keyword_hit_count": 0.0,
+        "keyword_coverage": 0.0,
+        "train_exact_copy": 0.0,
+        "format_score": 1.0,
+        "sent_count": 6.0,
+        "char_repeat": 0.13660625,
+        "bigram_repeat": 0.0,
+        "unique_word_rate": 0.8633937500000001,
+        "cangtou_acc": 0.08333333333333333,
+        "rhyme_ok": 0.3125,
+        "total_score": 0.8237208333333333
+      }
+    },
+    {
+      "sweep_id": "case_086",
+      "generated_jsonl": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\poetry-main-2926743\\sweep\\case_086\\generated_samples.jsonl",
+      "report_dir": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\evaluation\\reports\\transformer\\poetry-main-2926743_sweep\\case_086",
+      "decode_config": {
+        "temperature": 1.0,
+        "top_k": 100,
+        "top_p": 0.9,
+        "num_beams": 1,
+        "repetition_penalty": 1.1,
+        "no_repeat_ngram_size": 2
+      },
+      "metrics": {
+        "token_leak_num": 0.0,
+        "keyword_count": 0.8333333333333334,
+        "keyword_hit_count": 0.0,
+        "keyword_coverage": 0.0,
+        "train_exact_copy": 0.0,
+        "format_score": 1.0,
+        "sent_count": 6.0,
+        "char_repeat": 0.08920833333333333,
+        "bigram_repeat": 0.0,
+        "unique_word_rate": 0.9107916666666668,
+        "cangtou_acc": 0.08333333333333333,
+        "rhyme_ok": 0.20833333333333334,
+        "total_score": 0.817575
+      }
+    },
+    {
+      "sweep_id": "case_087",
+      "generated_jsonl": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\poetry-main-2926743\\sweep\\case_087\\generated_samples.jsonl",
+      "report_dir": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\evaluation\\reports\\transformer\\poetry-main-2926743_sweep\\case_087",
+      "decode_config": {
+        "temperature": 1.0,
+        "top_k": 100,
+        "top_p": 0.9,
+        "num_beams": 3,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 2
+      },
+      "metrics": {
+        "token_leak_num": 0.0,
+        "keyword_count": 0.8333333333333334,
+        "keyword_hit_count": 0.0,
+        "keyword_coverage": 0.0,
+        "train_exact_copy": 0.0,
+        "format_score": 1.0,
+        "sent_count": 6.0,
+        "char_repeat": 0.3509645833333333,
+        "bigram_repeat": 0.0,
+        "unique_word_rate": 0.6490354166666666,
+        "cangtou_acc": 0.08333333333333333,
+        "rhyme_ok": 0.25,
+        "total_score": 0.7714729166666666
+      }
+    },
+    {
+      "sweep_id": "case_088",
+      "generated_jsonl": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\poetry-main-2926743\\sweep\\case_088\\generated_samples.jsonl",
+      "report_dir": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\evaluation\\reports\\transformer\\poetry-main-2926743_sweep\\case_088",
+      "decode_config": {
+        "temperature": 1.0,
+        "top_k": 100,
+        "top_p": 0.9,
+        "num_beams": 3,
+        "repetition_penalty": 1.1,
+        "no_repeat_ngram_size": 2
+      },
+      "metrics": {
+        "token_leak_num": 0.0,
+        "keyword_count": 0.8333333333333334,
+        "keyword_hit_count": 0.0,
+        "keyword_coverage": 0.0,
+        "train_exact_copy": 0.0,
+        "format_score": 1.0,
+        "sent_count": 6.0,
+        "char_repeat": 0.22767916666666665,
+        "bigram_repeat": 0.0,
+        "unique_word_rate": 0.7723208333333332,
+        "cangtou_acc": 0.08333333333333333,
+        "rhyme_ok": 0.2708333333333333,
+        "total_score": 0.79925625
+      }
+    },
+    {
+      "sweep_id": "case_089",
+      "generated_jsonl": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\poetry-main-2926743\\sweep\\case_089\\generated_samples.jsonl",
+      "report_dir": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\evaluation\\reports\\transformer\\poetry-main-2926743_sweep\\case_089",
+      "decode_config": {
+        "temperature": 1.0,
+        "top_k": 100,
+        "top_p": 0.95,
+        "num_beams": 1,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 2
+      },
+      "metrics": {
+        "token_leak_num": 0.0,
+        "keyword_count": 0.8333333333333334,
+        "keyword_hit_count": 0.0,
+        "keyword_coverage": 0.0,
+        "train_exact_copy": 0.0,
+        "format_score": 1.0,
+        "sent_count": 6.0,
+        "char_repeat": 0.1265625,
+        "bigram_repeat": 0.0,
+        "unique_word_rate": 0.8734375,
+        "cangtou_acc": 0.08333333333333333,
+        "rhyme_ok": 0.20833333333333334,
+        "total_score": 0.81010625
+      }
+    },
+    {
+      "sweep_id": "case_090",
+      "generated_jsonl": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\poetry-main-2926743\\sweep\\case_090\\generated_samples.jsonl",
+      "report_dir": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\evaluation\\reports\\transformer\\poetry-main-2926743_sweep\\case_090",
+      "decode_config": {
+        "temperature": 1.0,
+        "top_k": 100,
+        "top_p": 0.95,
+        "num_beams": 1,
+        "repetition_penalty": 1.1,
+        "no_repeat_ngram_size": 2
+      },
+      "metrics": {
+        "token_leak_num": 0.0,
+        "keyword_count": 0.8333333333333334,
+        "keyword_hit_count": 0.0,
+        "keyword_coverage": 0.0,
+        "train_exact_copy": 0.0,
+        "format_score": 1.0,
+        "sent_count": 6.0,
+        "char_repeat": 0.09300208333333333,
+        "bigram_repeat": 0.0,
+        "unique_word_rate": 0.9069979166666666,
+        "cangtou_acc": 0.08333333333333333,
+        "rhyme_ok": 0.22916666666666666,
+        "total_score": 0.8199395833333334
+      }
+    },
+    {
+      "sweep_id": "case_091",
+      "generated_jsonl": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\poetry-main-2926743\\sweep\\case_091\\generated_samples.jsonl",
+      "report_dir": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\evaluation\\reports\\transformer\\poetry-main-2926743_sweep\\case_091",
+      "decode_config": {
+        "temperature": 1.0,
+        "top_k": 100,
+        "top_p": 0.95,
+        "num_beams": 3,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 2
+      },
+      "metrics": {
+        "token_leak_num": 0.0,
+        "keyword_count": 0.8333333333333334,
+        "keyword_hit_count": 0.0,
+        "keyword_coverage": 0.0,
+        "train_exact_copy": 0.0,
+        "format_score": 1.0,
+        "sent_count": 6.0,
+        "char_repeat": 0.3509645833333333,
+        "bigram_repeat": 0.0,
+        "unique_word_rate": 0.6490354166666666,
+        "cangtou_acc": 0.08333333333333333,
+        "rhyme_ok": 0.25,
+        "total_score": 0.7714729166666666
+      }
+    },
+    {
+      "sweep_id": "case_092",
+      "generated_jsonl": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\poetry-main-2926743\\sweep\\case_092\\generated_samples.jsonl",
+      "report_dir": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\evaluation\\reports\\transformer\\poetry-main-2926743_sweep\\case_092",
+      "decode_config": {
+        "temperature": 1.0,
+        "top_k": 100,
+        "top_p": 0.95,
+        "num_beams": 3,
+        "repetition_penalty": 1.1,
+        "no_repeat_ngram_size": 2
+      },
+      "metrics": {
+        "token_leak_num": 0.0,
+        "keyword_count": 0.8333333333333334,
+        "keyword_hit_count": 0.0,
+        "keyword_coverage": 0.0,
+        "train_exact_copy": 0.0,
+        "format_score": 1.0,
+        "sent_count": 6.0,
+        "char_repeat": 0.22767916666666665,
+        "bigram_repeat": 0.0,
+        "unique_word_rate": 0.7723208333333332,
+        "cangtou_acc": 0.08333333333333333,
+        "rhyme_ok": 0.2708333333333333,
+        "total_score": 0.79925625
+      }
+    },
+    {
+      "sweep_id": "case_093",
+      "generated_jsonl": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\poetry-main-2926743\\sweep\\case_093\\generated_samples.jsonl",
+      "report_dir": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\evaluation\\reports\\transformer\\poetry-main-2926743_sweep\\case_093",
+      "decode_config": {
+        "temperature": 1.0,
+        "top_k": 100,
+        "top_p": 1.0,
+        "num_beams": 1,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 2
+      },
+      "metrics": {
+        "token_leak_num": 0.0,
+        "keyword_count": 0.8333333333333334,
+        "keyword_hit_count": 0.0,
+        "keyword_coverage": 0.0,
+        "train_exact_copy": 0.0,
+        "format_score": 1.0,
+        "sent_count": 6.0,
+        "char_repeat": 0.13154583333333333,
+        "bigram_repeat": 0.0,
+        "unique_word_rate": 0.8684541666666666,
+        "cangtou_acc": 0.08333333333333333,
+        "rhyme_ok": 0.2708333333333333,
+        "total_score": 0.81848125
+      }
+    },
+    {
+      "sweep_id": "case_094",
+      "generated_jsonl": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\poetry-main-2926743\\sweep\\case_094\\generated_samples.jsonl",
+      "report_dir": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\evaluation\\reports\\transformer\\poetry-main-2926743_sweep\\case_094",
+      "decode_config": {
+        "temperature": 1.0,
+        "top_k": 100,
+        "top_p": 1.0,
+        "num_beams": 1,
+        "repetition_penalty": 1.1,
+        "no_repeat_ngram_size": 2
+      },
+      "metrics": {
+        "token_leak_num": 0.0,
+        "keyword_count": 0.8333333333333334,
+        "keyword_hit_count": 0.0,
+        "keyword_coverage": 0.0,
+        "train_exact_copy": 0.0,
+        "format_score": 1.0,
+        "sent_count": 6.0,
+        "char_repeat": 0.07857083333333334,
+        "bigram_repeat": 0.0,
+        "unique_word_rate": 0.9214291666666666,
+        "cangtou_acc": 0.08333333333333333,
+        "rhyme_ok": 0.22916666666666666,
+        "total_score": 0.822825
+      }
+    },
+    {
+      "sweep_id": "case_095",
+      "generated_jsonl": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\poetry-main-2926743\\sweep\\case_095\\generated_samples.jsonl",
+      "report_dir": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\evaluation\\reports\\transformer\\poetry-main-2926743_sweep\\case_095",
+      "decode_config": {
+        "temperature": 1.0,
+        "top_k": 100,
+        "top_p": 1.0,
+        "num_beams": 3,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 2
+      },
+      "metrics": {
+        "token_leak_num": 0.0,
+        "keyword_count": 0.8333333333333334,
+        "keyword_hit_count": 0.0,
+        "keyword_coverage": 0.0,
+        "train_exact_copy": 0.0,
+        "format_score": 1.0,
+        "sent_count": 6.0,
+        "char_repeat": 0.3509645833333333,
+        "bigram_repeat": 0.0,
+        "unique_word_rate": 0.6490354166666666,
+        "cangtou_acc": 0.08333333333333333,
+        "rhyme_ok": 0.25,
+        "total_score": 0.7714729166666666
+      }
+    },
+    {
+      "sweep_id": "case_096",
+      "generated_jsonl": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\poetry-main-2926743\\sweep\\case_096\\generated_samples.jsonl",
+      "report_dir": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\evaluation\\reports\\transformer\\poetry-main-2926743_sweep\\case_096",
+      "decode_config": {
+        "temperature": 1.0,
+        "top_k": 100,
+        "top_p": 1.0,
+        "num_beams": 3,
+        "repetition_penalty": 1.1,
+        "no_repeat_ngram_size": 2
+      },
+      "metrics": {
+        "token_leak_num": 0.0,
+        "keyword_count": 0.8333333333333334,
+        "keyword_hit_count": 0.0,
+        "keyword_coverage": 0.0,
+        "train_exact_copy": 0.0,
+        "format_score": 1.0,
+        "sent_count": 6.0,
+        "char_repeat": 0.22767916666666665,
+        "bigram_repeat": 0.0,
+        "unique_word_rate": 0.7723208333333332,
+        "cangtou_acc": 0.08333333333333333,
+        "rhyme_ok": 0.2708333333333333,
+        "total_score": 0.79925625
+      }
+    },
+    {
+      "sweep_id": "case_097",
+      "generated_jsonl": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\poetry-main-2926743\\sweep\\case_097\\generated_samples.jsonl",
+      "report_dir": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\evaluation\\reports\\transformer\\poetry-main-2926743_sweep\\case_097",
+      "decode_config": {
+        "temperature": 1.0,
+        "top_k": 200,
+        "top_p": 0.9,
+        "num_beams": 1,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 2
+      },
+      "metrics": {
+        "token_leak_num": 0.0,
+        "keyword_count": 0.8333333333333334,
+        "keyword_hit_count": 0.0,
+        "keyword_coverage": 0.0,
+        "train_exact_copy": 0.0,
+        "format_score": 1.0,
+        "sent_count": 6.0,
+        "char_repeat": 0.13080833333333333,
+        "bigram_repeat": 0.0,
+        "unique_word_rate": 0.8691916666666667,
+        "cangtou_acc": 0.08333333333333333,
+        "rhyme_ok": 0.1875,
+        "total_score": 0.8061250000000001
+      }
+    },
+    {
+      "sweep_id": "case_098",
+      "generated_jsonl": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\poetry-main-2926743\\sweep\\case_098\\generated_samples.jsonl",
+      "report_dir": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\evaluation\\reports\\transformer\\poetry-main-2926743_sweep\\case_098",
+      "decode_config": {
+        "temperature": 1.0,
+        "top_k": 200,
+        "top_p": 0.9,
+        "num_beams": 1,
+        "repetition_penalty": 1.1,
+        "no_repeat_ngram_size": 2
+      },
+      "metrics": {
+        "token_leak_num": 0.0,
+        "keyword_count": 0.8333333333333334,
+        "keyword_hit_count": 0.0,
+        "keyword_coverage": 0.0,
+        "train_exact_copy": 0.0,
+        "format_score": 1.0,
+        "sent_count": 6.0,
+        "char_repeat": 0.08384791666666667,
+        "bigram_repeat": 0.0,
+        "unique_word_rate": 0.9161520833333333,
+        "cangtou_acc": 0.08333333333333333,
+        "rhyme_ok": 0.20833333333333334,
+        "total_score": 0.8186479166666668
+      }
+    },
+    {
+      "sweep_id": "case_099",
+      "generated_jsonl": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\poetry-main-2926743\\sweep\\case_099\\generated_samples.jsonl",
+      "report_dir": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\evaluation\\reports\\transformer\\poetry-main-2926743_sweep\\case_099",
+      "decode_config": {
+        "temperature": 1.0,
+        "top_k": 200,
+        "top_p": 0.9,
+        "num_beams": 3,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 2
+      },
+      "metrics": {
+        "token_leak_num": 0.0,
+        "keyword_count": 0.8333333333333334,
+        "keyword_hit_count": 0.0,
+        "keyword_coverage": 0.0,
+        "train_exact_copy": 0.0,
+        "format_score": 1.0,
+        "sent_count": 6.0,
+        "char_repeat": 0.3509645833333333,
+        "bigram_repeat": 0.0,
+        "unique_word_rate": 0.6490354166666666,
+        "cangtou_acc": 0.08333333333333333,
+        "rhyme_ok": 0.25,
+        "total_score": 0.7714729166666666
+      }
+    },
+    {
+      "sweep_id": "case_100",
+      "generated_jsonl": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\poetry-main-2926743\\sweep\\case_100\\generated_samples.jsonl",
+      "report_dir": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\evaluation\\reports\\transformer\\poetry-main-2926743_sweep\\case_100",
+      "decode_config": {
+        "temperature": 1.0,
+        "top_k": 200,
+        "top_p": 0.9,
+        "num_beams": 3,
+        "repetition_penalty": 1.1,
+        "no_repeat_ngram_size": 2
+      },
+      "metrics": {
+        "token_leak_num": 0.0,
+        "keyword_count": 0.8333333333333334,
+        "keyword_hit_count": 0.0,
+        "keyword_coverage": 0.0,
+        "train_exact_copy": 0.0,
+        "format_score": 1.0,
+        "sent_count": 6.0,
+        "char_repeat": 0.22767916666666665,
+        "bigram_repeat": 0.0,
+        "unique_word_rate": 0.7723208333333332,
+        "cangtou_acc": 0.08333333333333333,
+        "rhyme_ok": 0.2708333333333333,
+        "total_score": 0.79925625
+      }
+    },
+    {
+      "sweep_id": "case_101",
+      "generated_jsonl": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\poetry-main-2926743\\sweep\\case_101\\generated_samples.jsonl",
+      "report_dir": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\evaluation\\reports\\transformer\\poetry-main-2926743_sweep\\case_101",
+      "decode_config": {
+        "temperature": 1.0,
+        "top_k": 200,
+        "top_p": 0.95,
+        "num_beams": 1,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 2
+      },
+      "metrics": {
+        "token_leak_num": 0.0,
+        "keyword_count": 0.8333333333333334,
+        "keyword_hit_count": 0.0,
+        "keyword_coverage": 0.0,
+        "train_exact_copy": 0.0,
+        "format_score": 1.0,
+        "sent_count": 6.0,
+        "char_repeat": 0.10014166666666668,
+        "bigram_repeat": 0.0,
+        "unique_word_rate": 0.8998583333333333,
+        "cangtou_acc": 0.08333333333333333,
+        "rhyme_ok": 0.1875,
+        "total_score": 0.8122666666666666
+      }
+    },
+    {
+      "sweep_id": "case_102",
+      "generated_jsonl": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\poetry-main-2926743\\sweep\\case_102\\generated_samples.jsonl",
+      "report_dir": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\evaluation\\reports\\transformer\\poetry-main-2926743_sweep\\case_102",
+      "decode_config": {
+        "temperature": 1.0,
+        "top_k": 200,
+        "top_p": 0.95,
+        "num_beams": 1,
+        "repetition_penalty": 1.1,
+        "no_repeat_ngram_size": 2
+      },
+      "metrics": {
+        "token_leak_num": 0.0,
+        "keyword_count": 0.8333333333333334,
+        "keyword_hit_count": 0.0,
+        "keyword_coverage": 0.0,
+        "train_exact_copy": 0.0,
+        "format_score": 1.0,
+        "sent_count": 6.0,
+        "char_repeat": 0.06480000000000001,
+        "bigram_repeat": 0.0,
+        "unique_word_rate": 0.9352,
+        "cangtou_acc": 0.08333333333333333,
+        "rhyme_ok": 0.16666666666666666,
+        "total_score": 0.8162104166666667
+      }
+    },
+    {
+      "sweep_id": "case_103",
+      "generated_jsonl": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\poetry-main-2926743\\sweep\\case_103\\generated_samples.jsonl",
+      "report_dir": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\evaluation\\reports\\transformer\\poetry-main-2926743_sweep\\case_103",
+      "decode_config": {
+        "temperature": 1.0,
+        "top_k": 200,
+        "top_p": 0.95,
+        "num_beams": 3,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 2
+      },
+      "metrics": {
+        "token_leak_num": 0.0,
+        "keyword_count": 0.8333333333333334,
+        "keyword_hit_count": 0.0,
+        "keyword_coverage": 0.0,
+        "train_exact_copy": 0.0,
+        "format_score": 1.0,
+        "sent_count": 6.0,
+        "char_repeat": 0.3509645833333333,
+        "bigram_repeat": 0.0,
+        "unique_word_rate": 0.6490354166666666,
+        "cangtou_acc": 0.08333333333333333,
+        "rhyme_ok": 0.25,
+        "total_score": 0.7714729166666666
+      }
+    },
+    {
+      "sweep_id": "case_104",
+      "generated_jsonl": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\poetry-main-2926743\\sweep\\case_104\\generated_samples.jsonl",
+      "report_dir": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\evaluation\\reports\\transformer\\poetry-main-2926743_sweep\\case_104",
+      "decode_config": {
+        "temperature": 1.0,
+        "top_k": 200,
+        "top_p": 0.95,
+        "num_beams": 3,
+        "repetition_penalty": 1.1,
+        "no_repeat_ngram_size": 2
+      },
+      "metrics": {
+        "token_leak_num": 0.0,
+        "keyword_count": 0.8333333333333334,
+        "keyword_hit_count": 0.0,
+        "keyword_coverage": 0.0,
+        "train_exact_copy": 0.0,
+        "format_score": 1.0,
+        "sent_count": 6.0,
+        "char_repeat": 0.22767916666666665,
+        "bigram_repeat": 0.0,
+        "unique_word_rate": 0.7723208333333332,
+        "cangtou_acc": 0.08333333333333333,
+        "rhyme_ok": 0.2708333333333333,
+        "total_score": 0.79925625
+      }
+    },
+    {
+      "sweep_id": "case_105",
+      "generated_jsonl": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\poetry-main-2926743\\sweep\\case_105\\generated_samples.jsonl",
+      "report_dir": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\evaluation\\reports\\transformer\\poetry-main-2926743_sweep\\case_105",
+      "decode_config": {
+        "temperature": 1.0,
+        "top_k": 200,
+        "top_p": 1.0,
+        "num_beams": 1,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 2
+      },
+      "metrics": {
+        "token_leak_num": 0.0,
+        "keyword_count": 0.8333333333333334,
+        "keyword_hit_count": 0.0,
+        "keyword_coverage": 0.0,
+        "train_exact_copy": 0.0,
+        "format_score": 1.0,
+        "sent_count": 6.0,
+        "char_repeat": 0.09560625,
+        "bigram_repeat": 0.0,
+        "unique_word_rate": 0.90439375,
+        "cangtou_acc": 0.08333333333333333,
+        "rhyme_ok": 0.3541666666666667,
+        "total_score": 0.8381729166666667
+      }
+    },
+    {
+      "sweep_id": "case_106",
+      "generated_jsonl": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\poetry-main-2926743\\sweep\\case_106\\generated_samples.jsonl",
+      "report_dir": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\evaluation\\reports\\transformer\\poetry-main-2926743_sweep\\case_106",
+      "decode_config": {
+        "temperature": 1.0,
+        "top_k": 200,
+        "top_p": 1.0,
+        "num_beams": 1,
+        "repetition_penalty": 1.1,
+        "no_repeat_ngram_size": 2
+      },
+      "metrics": {
+        "token_leak_num": 0.0,
+        "keyword_count": 0.8333333333333334,
+        "keyword_hit_count": 0.0,
+        "keyword_coverage": 0.0,
+        "train_exact_copy": 0.0,
+        "format_score": 1.0,
+        "sent_count": 6.0,
+        "char_repeat": 0.07142291666666667,
+        "bigram_repeat": 0.0,
+        "unique_word_rate": 0.9285770833333334,
+        "cangtou_acc": 0.08333333333333333,
+        "rhyme_ok": 0.20833333333333334,
+        "total_score": 0.8211354166666666
+      }
+    },
+    {
+      "sweep_id": "case_107",
+      "generated_jsonl": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\poetry-main-2926743\\sweep\\case_107\\generated_samples.jsonl",
+      "report_dir": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\evaluation\\reports\\transformer\\poetry-main-2926743_sweep\\case_107",
+      "decode_config": {
+        "temperature": 1.0,
+        "top_k": 200,
+        "top_p": 1.0,
+        "num_beams": 3,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 2
+      },
+      "metrics": {
+        "token_leak_num": 0.0,
+        "keyword_count": 0.8333333333333334,
+        "keyword_hit_count": 0.0,
+        "keyword_coverage": 0.0,
+        "train_exact_copy": 0.0,
+        "format_score": 1.0,
+        "sent_count": 6.0,
+        "char_repeat": 0.3509645833333333,
+        "bigram_repeat": 0.0,
+        "unique_word_rate": 0.6490354166666666,
+        "cangtou_acc": 0.08333333333333333,
+        "rhyme_ok": 0.25,
+        "total_score": 0.7714729166666666
+      }
+    },
+    {
+      "sweep_id": "case_108",
+      "generated_jsonl": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\poetry-main-2926743\\sweep\\case_108\\generated_samples.jsonl",
+      "report_dir": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\evaluation\\reports\\transformer\\poetry-main-2926743_sweep\\case_108",
+      "decode_config": {
+        "temperature": 1.0,
+        "top_k": 200,
+        "top_p": 1.0,
+        "num_beams": 3,
+        "repetition_penalty": 1.1,
+        "no_repeat_ngram_size": 2
+      },
+      "metrics": {
+        "token_leak_num": 0.0,
+        "keyword_count": 0.8333333333333334,
+        "keyword_hit_count": 0.0,
+        "keyword_coverage": 0.0,
+        "train_exact_copy": 0.0,
+        "format_score": 1.0,
+        "sent_count": 6.0,
+        "char_repeat": 0.22767916666666665,
+        "bigram_repeat": 0.0,
+        "unique_word_rate": 0.7723208333333332,
+        "cangtou_acc": 0.08333333333333333,
+        "rhyme_ok": 0.2708333333333333,
+        "total_score": 0.79925625
+      }
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{"id": "classic_prefix", "mode": "prefix_continue", "genre": "wuyan_lvshi", "prompt": "丽日照残春"}
+{"id": "classic_cangtou", "mode": "cangtou", "genre": "qiyan_jueju", "prompt": "深度学习"}
+{"id": "qjj_prefix", "mode": "prefix_continue", "genre": "qiyan_jueju", "prompt": "黄河远上白云间"}
+{"id": "qjj_cangtou", "mode": "cangtou", "genre": "qiyan_jueju", "prompt": "了身脱命"}
+{"id": "wjj_1", "mode": "normal", "genre": "wuyan_jueju", "prompt": "归乡"}
+{"id": "wjj_2", "mode": "normal", "genre": "wuyan_jueju", "prompt": "咏物"}
+{"id": "wjj_3", "mode": "normal", "genre": "wuyan_jueju", "prompt": "田园"}
+{"id": "qjj_2", "mode": "normal", "genre": "qiyan_jueju", "prompt": "黄昏"}
+{"id": "qjj_3", "mode": "normal", "genre": "qiyan_jueju", "prompt": "秋日"}
+{"id": "wlv_1", "mode": "normal", "genre": "wuyan_lvshi", "prompt": "山雨"}
+{"id": "wlv_2", "mode": "normal", "genre": "wuyan_lvshi", "prompt": "江月"}
+{"id": "wlv_3", "mode": "normal", "genre": "wuyan_lvshi", "prompt": "春山"}
+{"id": "qlv_1", "mode": "normal", "genre": "qiyan_lvshi", "prompt": "长安春望"}
+{"id": "qlv_2", "mode": "normal", "genre": "qiyan_lvshi", "prompt": "秋夜登楼"}
+{"id": "qlv_3", "mode": "normal", "genre": "qiyan_lvshi", "prompt": "都市生活"}

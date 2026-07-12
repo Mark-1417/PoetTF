@@ -1,0 +1,32 @@
+{
+  "model": "transformer",
+  "preset": "e0",
+  "run_dir": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\smoke_test",
+  "checkpoint": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\smoke_test\\transformer_outputs\\best.pt",
+  "generated_jsonl": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\smoke_test\\generated_samples.jsonl",
+  "seed": 123,
+  "epochs": 2,
+  "batch_size": 16,
+  "lr": 0.0003,
+  "weight_decay": 0.01,
+  "patience": 3,
+  "min_delta": 0.0,
+  "temperature": 0.9,
+  "top_k": 50,
+  "top_p": 0.95,
+  "num_beams": 1,
+  "repetition_penalty": 1.1,
+  "no_repeat_ngram_size": 2,
+  "predict_prompt": "丽日照残春",
+  "acrostic_prompt": "深度学习",
+  "files": {
+    "checkpoint": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\smoke_test\\transformer_outputs\\best.pt",
+    "latest_checkpoint": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\smoke_test\\transformer_outputs\\latest.pt",
+    "vocab": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\smoke_test\\transformer_outputs\\vocab.json",
+    "model_config": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\smoke_test\\transformer_outputs\\model_config.json",
+    "train_config": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\smoke_test\\transformer_outputs\\train_config.json",
+    "run_config": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\smoke_test\\transformer_outputs\\run_config.json",
+    "metrics": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\smoke_test\\transformer_outputs\\metrics.json",
+    "generated_jsonl": "D:\\AIsummer\\古诗生成\\pytorch_peot_rnn-main\\runs\\transformer\\smoke_test\\generated_samples.jsonl"
+  }
+}

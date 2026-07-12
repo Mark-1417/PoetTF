@@ -1,0 +1,96 @@
+import argparse
+import json
+import os
+from pathlib import Path
+
+os.environ.setdefault("KMP_DUPLICATE_LIB_OK", "TRUE")
+
+import torch
+from torch.utils.data import DataLoader
+
+from config import ModelConfig, TrainConfig
+from data import (
+    PoetryDataset,
+    Vocabulary,
+    deterministic_split,
+    filter_records,
+    load_records,
+    make_collate_fn,
+)
+from model import CausalPoetryTransformer
+from trainer import Trainer, set_seed
+
+
+def parse_args() -> argparse.Namespace:
+    parser = argparse.ArgumentParser(description="Train causal Transformer poetry model")
+    parser.add_argument("--train-data", required=True)
+    parser.add_argument("--valid-data")
+    parser.add_argument("--output-dir", default="transformer_poetry/outputs")
+    parser.add_argument("--max-seq-len", type=int, default=128)
+    parser.add_argument("--min-frequency", type=int, default=1)
+    parser.add_argument("--genres", nargs="+", default=["WUJUE", "QIJUE", "WULV", "QILV"])
+    parser.add_argument("--quality-flags", nargs="+", default=["clean", "has_placeholder"])
+    parser.add_argument("--include-low-confidence", action="store_true")
+    parser.add_argument("--d-model", type=int, default=128)
+    parser.add_argument("--nhead", type=int, default=4)
+    parser.add_argument("--num-layers", type=int, default=2)
+    parser.add_argument("--ffn-dim", type=int, default=512)
+    parser.add_argument("--dropout", type=float, default=0.1)
+    parser.add_argument("--batch-size", type=int, default=64)
+    parser.add_argument("--epochs", type=int, default=10)
+    parser.add_argument("--lr", type=float, default=3e-4)
+    parser.add_argument("--weight-decay", type=float, default=1e-2)
+    parser.add_argument("--seed", type=int, default=123)
+    parser.add_argument("--ignore-unk-target", action="store_true")
+    return parser.parse_args()
+
+
+def main() -> None:
+    args = parse_args()
+    set_seed(args.seed)
+    train_records = load_records(args.train_data, split="train")
+    train_records = filter_records(
+        train_records,
+        genres=args.genres,
+        quality_flags=args.quality_flags,
+        include_low_confidence=args.include_low_confidence,
+    )
+    if args.valid_data:
+        valid_records = load_records(args.valid_data, split="valid")
+        valid_records = filter_records(
+            valid_records,
+            genres=args.genres,
+            quality_flags=args.quality_flags,
+            include_low_confidence=args.include_low_confidence,
+        )
+    else:
+        train_records, valid_records = deterministic_split(train_records)
+    vocab = Vocabulary.build(train_records + valid_records, min_frequency=args.min_frequency)
+    model_config = ModelConfig(
+        vocab_size=vocab.size,
+        pad_id=vocab.pad_id,
+        max_seq_len=args.max_seq_len,
+        d_model=args.d_model,
+        nhead=args.nhead,
+        num_layers=args.num_layers,
+        dim_feedforward=args.ffn_dim,
+        dropout=args.dropout,
+    )
+    train_config = TrainConfig(
+        batch_size=args.batch_size,
+        epochs=args.epochs,
+        learning_rate=args.lr,
+        weight_decay=args.weight_decay,
+        seed=args.seed,
+    )
+    model = CausalPoetryTransformer(model_config)
+    train_dataset = PoetryDataset(train_records, vocab, args.max_seq_len)
+    valid_dataset = PoetryDataset(valid_records, vocab, args.max_seq_len)
+    train_loader = DataLoader(train_dataset, batch_size=args.batch_size, shuffle=True, collate_fn=make_collate_fn(vocab.pad_id))
+    valid_loader = DataLoader(valid_dataset, batch_size=args.batch_size, shuffle=False, collate_fn=make_collate_fn(vocab.pad_id))
+    trainer = Trainer(model, train_loader, valid_loader, train_config, torch.device("cuda" if torch.cuda.is_available() else "cpu"))
+    trainer.train()
+
+
+if __name__ == "__main__":
+    main()

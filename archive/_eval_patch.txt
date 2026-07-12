@@ -1,0 +1,59 @@
+﻿*** Begin Patch
+*** Update File: evaluation/2_evaluate.py
+@@
+-import argparse
+-import json
+-import os
+-import re
+-from collections import Counter
++import argparse
++import json
++import os
++import re
++from collections import Counter
++from pathlib import Path
+@@
+-DEFAULT_TEST_SET = [
++ROOT_DIR = Path(__file__).resolve().parents[1]
++DEFAULT_TEST_SET = [
+@@
+-def build_arg_parser():
++def build_arg_parser():
+     parser = argparse.ArgumentParser(description='古诗生成统一评估脚本')
+     parser.add_argument('--mode', choices=['auto_generate', 'compare', 'single', 'jsonl'], default='compare')
+-    parser.add_argument('--train-data', default=os.environ.get('POETRY_TRAIN_DATA'))
+-    parser.add_argument('--test-set', default=None)
+-    parser.add_argument('--output-dir', default='evaluation_outputs')
++    parser.add_argument('--train-data', default=os.environ.get('POETRY_TRAIN_DATA', str(ROOT_DIR / 'data' / 'processed' / 'all.jsonl')))
++    parser.add_argument('--test-set', default=None)
++    parser.add_argument('--output-dir', default=str(ROOT_DIR / 'evaluation' / 'reports'))
+@@
+-    parser.add_argument('--rnn-file', default=None)
+-    parser.add_argument('--transformer-file', default=None)
+-    parser.add_argument('--generated-jsonl', default=None)
++    parser.add_argument('--rnn-file', default=None)
++    parser.add_argument('--transformer-file', default=None)
++    parser.add_argument('--generated-jsonl', default=None)
+@@
+ def main():
+@@
+-    ensure_dir(args.output_dir)
++    ensure_dir(args.output_dir)
++    ensure_dir(str(ROOT_DIR / 'evaluation' / 'figures'))
+ 
+     test_set = load_test_set(args.test_set)
+@@
+-        rnn_csv = os.path.join(args.output_dir, 'rnn_eval.csv')
+-        trans_csv = os.path.join(args.output_dir, 'transformer_eval.csv')
++        rnn_csv = os.path.join(args.output_dir, 'rnn_eval.csv')
++        trans_csv = os.path.join(args.output_dir, 'transformer_eval.csv')
+         df_rnn = evaluator.batch_run(test_set, rnn_poems, rnn_csv)
+         df_trans = evaluator.batch_run(test_set, trans_poems, trans_csv)
+-        draw_compare_fig(df_rnn, df_trans, args.output_dir, prompt_names)
++        draw_compare_fig(df_rnn, df_trans, str(ROOT_DIR / 'evaluation' / 'figures'), prompt_names)
+         summary = {
+@@
+-        with open(os.path.join(args.output_dir, 'summary.json'), 'w', encoding='utf-8') as fp:
++        with open(os.path.join(args.output_dir, 'summary.json'), 'w', encoding='utf-8') as fp:
+             json.dump(summary, fp, ensure_ascii=False, indent=2)
+*** End Patch

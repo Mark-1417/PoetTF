@@ -1,0 +1,5 @@
+[
+  {"id": "prefix_1", "mode": "prefix_continue", "genre": "wuyan_jueju", "prompt": "白日依山尽"},
+  {"id": "acrostic_1", "mode": "cangtou", "genre": "qiyan_jueju", "prompt": "深度学习"},
+  {"id": "normal_1", "mode": "normal", "genre": "qiyan_jueju", "prompt": "月夜山居"}
+]

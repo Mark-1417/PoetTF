@@ -1,0 +1,8 @@
+﻿token_leak_num,keyword_count,keyword_hit_count,keyword_coverage,train_exact_copy,format_score,sent_count,char_repeat,bigram_repeat,unique_word_rate,cangtou_acc,rhyme_ok,rhyme_2,rhyme_4,prompt,genre,mode,raw_poem,total_score
+0,0,0,0.0,0,1.0,4,0.2,0.0,0.8,0.0,0,an,o,丽日照残春,wuyan_jueju,prefix_continue,丽日照残春，春风不可怜。不知春色尽，不是故人多。,0.76
+0,0,0,0.0,0,1.0,4,0.3214,0.125,0.6786,1.0,1,an,an,深度学习,qiyan_jueju,cangtou,深宫春色满宫墙，度里春风不可怜。学得东风不可惜，习家春色不堪怜。,0.8982
+0,1,0,0.0,0,1.0,4,0.6071,0.3333,0.3929,0.0,0,en,u,月夜山居,qiyan_jueju,normal,一夜夜来无限好，夜来无一事无心。不见一时无事不，夜夜夜来无事无。,0.5786
+0,1,0,0.0,0,1.0,4,0.75,0.5,0.25,0.0,0,ei,i,江烟黄昏,qiyan_jueju,normal,江水满江江水水，江湖水水平湖水。江水水如江水一，江水水如江水一。,0.5
+0,1,0,0.0,0,1.0,4,0.8571,0.7083,0.1429,0.0,1,ang,ang,江楼晚忆,qiyan_jueju,normal,江上望江江上望，江江上望江楼望。江江上江江上江，江上望江江上江。,0.5661
+0,1,0,0.0,0,1.0,4,0.6071,0.2917,0.3929,0.0,0,i,eng,秋日闲思,qiyan_jueju,normal,秋江一夜江江水，秋水一江江水一。不见江潮不可见，一夜江江水上青。,0.5911
+0,1,0,0.0,0,1.0,4,0.3214,0.0417,0.6786,0.0,0,ou,u,都市记忆,qiyan_jueju,normal,一曲不知何处是，今年不是人间有。今日是非真闲不，不是无人问我无。,0.7232

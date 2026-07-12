@@ -1,0 +1,5 @@
+[
+  {"id": "prefix_tiny", "mode": "prefix_continue", "genre": "wuyan_jueju", "prompt": "白日依山尽"},
+  {"id": "acrostic_tiny", "mode": "cangtou", "genre": "qiyan_jueju", "prompt": "白黄欲更"},
+  {"id": "normal_tiny", "mode": "normal", "genre": "qiyan_jueju", "prompt": "明月"}
+]

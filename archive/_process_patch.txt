@@ -1,0 +1,14 @@
+﻿*** Begin Patch
+*** Update File: process.py
+@@
+ def get_data(config):
+     if os.path.exists(config.pickle_path):
+-        data = np.load(config.pickle_path, allow_pickle=True)
++        data = np.load(config.pickle_path, allow_pickle=True)
+         data, word2idx, idx2word = data['data'], data['word2idx'].item(), data['idx2word'].item()
+         return data, word2idx, idx2word
+ 
+-    with open(config.data_path, 'r') as fp:
++    with open(config.data_path, 'r', encoding='utf-8') as fp:
+         data = fp.read().split('\n')
+*** End Patch

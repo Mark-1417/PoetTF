@@ -1,0 +1,32 @@
+{
+  "model": "transformer",
+  "preset": "e0",
+  "run_dir": "/project/clli_09/poetry/pytorch_peot_rnn-main/runs/transformer/20260712_213101",
+  "checkpoint": "/project/clli_09/poetry/pytorch_peot_rnn-main/runs/transformer/20260712_213101/transformer_outputs/best.pt",
+  "generated_jsonl": "/project/clli_09/poetry/pytorch_peot_rnn-main/runs/transformer/20260712_213101/generated_samples.jsonl",
+  "seed": 123,
+  "epochs": 2,
+  "batch_size": 32,
+  "lr": 0.0003,
+  "weight_decay": 0.01,
+  "patience": 3,
+  "min_delta": 0.0,
+  "temperature": 1.0,
+  "top_k": 0,
+  "top_p": 1.0,
+  "num_beams": 1,
+  "repetition_penalty": 1.1,
+  "no_repeat_ngram_size": 2,
+  "predict_prompt": "丽日照残春",
+  "acrostic_prompt": "深度学习",
+  "files": {
+    "checkpoint": "/project/clli_09/poetry/pytorch_peot_rnn-main/runs/transformer/20260712_213101/transformer_outputs/best.pt",
+    "latest_checkpoint": "/project/clli_09/poetry/pytorch_peot_rnn-main/runs/transformer/20260712_213101/transformer_outputs/latest.pt",
+    "vocab": "/project/clli_09/poetry/pytorch_peot_rnn-main/runs/transformer/20260712_213101/transformer_outputs/vocab.json",
+    "model_config": "/project/clli_09/poetry/pytorch_peot_rnn-main/runs/transformer/20260712_213101/transformer_outputs/model_config.json",
+    "train_config": "/project/clli_09/poetry/pytorch_peot_rnn-main/runs/transformer/20260712_213101/transformer_outputs/train_config.json",
+    "run_config": "/project/clli_09/poetry/pytorch_peot_rnn-main/runs/transformer/20260712_213101/transformer_outputs/run_config.json",
+    "metrics": "/project/clli_09/poetry/pytorch_peot_rnn-main/runs/transformer/20260712_213101/transformer_outputs/metrics.json",
+    "generated_jsonl": "/project/clli_09/poetry/pytorch_peot_rnn-main/runs/transformer/20260712_213101/generated_samples.jsonl"
+  }
+}

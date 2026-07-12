@@ -1,0 +1,43 @@
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+.conda/
+
+# Data are maintained in the data teammate's repository
+data/
+data_processed/
+*.jsonl
+*.npz
+!transformer_poetry/tests/sample.jsonl
+
+# Training outputs and model weights
+outputs/
+test_outputs/
+checkpoints/
+logs/
+*.pt
+*.pth
+*.ckpt
+*.bin
+
+# Local experiment artifacts
+results/
+wandb/
+tensorboard/
+*.log
+
+# Editors and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# This workspace contains unrelated team files; add only the model package.
+pytorch_peot_rnn-main/
+peot_changed.txt
+peot_deduplicated.txt
+*.pdf

@@ -1,0 +1,9 @@
+{"id":"t1","source":"test","content":"白日依山尽|黄河入海流|欲穷千里目|更上一层楼","genre":"WUJUE","keywords":["登楼"],"split":"train"}
+{"id":"t2","source":"test","content":"床前明月光|疑是地上霜|举头望明月|低头思故乡","genre":"WUJUE","keywords":["明月","故乡"],"split":"train"}
+{"id":"t3","source":"test","content":"松下问童子|言师采药去|只在此山中|云深不知处","genre":"WUJUE","keywords":["山中"],"split":"train"}
+{"id":"t4","source":"test","content":"千山鸟飞绝|万径人踪灭|孤舟蓑笠翁|独钓寒江雪","genre":"WUJUE","keywords":["寒江","孤舟"],"split":"train"}
+{"id":"t5","source":"test","content":"朝辞白帝彩云间|千里江陵一日还|两岸猿声啼不住|轻舟已过万重山","genre":"QIJUE","keywords":["轻舟","江陵"],"split":"train"}
+{"id":"t6","source":"test","content":"渭城朝雨浥轻尘|客舍青青柳色新|劝君更尽一杯酒|西出阳关无故人","genre":"QIJUE","keywords":["送别"],"split":"train"}
+{"id":"v1","source":"test","content":"月落乌啼霜满天|江枫渔火对愁眠|姑苏城外寒山寺|夜半钟声到客船","genre":"QIJUE","keywords":["夜半","客船"],"split":"valid"}
+{"id":"v2","source":"test","content":"故人西辞黄鹤楼|烟花三月下扬州|孤帆远影碧空尽|唯见长江天际流","genre":"QIJUE","keywords":["黄鹤楼","送别"],"split":"valid"}
+{"id":"e1","source":"test","content":"移舟泊烟渚|日暮客愁新|野旷天低树|江清月近人","genre":"WUJUE","keywords":["江清","月"],"split":"test"}

@@ -1,0 +1,8 @@
+{
+  "temperature": 1.0,
+  "top_k": 100,
+  "top_p": 0.95,
+  "num_beams": 1,
+  "repetition_penalty": 1.1,
+  "no_repeat_ngram_size": 2
+}
